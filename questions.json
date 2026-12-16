@@ -1,0 +1,929 @@
+[
+ {
+  "id": "V01",
+  "domain": "verbal",
+  "subtype": "אנלוגיה מילולית",
+  "difficulty": 1,
+  "stem": "השלימו את המילה החסרה, כך שהקשר בזוג השני יהיה כמו בזוג הראשון.",
+  "pair": [
+   "אצבע : יד",
+   "ענף : ?"
+  ],
+  "series": null,
+  "figure": null,
+  "options": [
+   {
+    "text": "עלה"
+   },
+   {
+    "text": "יער"
+   },
+   {
+    "text": "שורש"
+   },
+   {
+    "text": "עץ"
+   }
+  ],
+  "answer": 3,
+  "hint": "האצבע היא חלק מהיד. מה הענף?",
+  "explain": "אצבע היא חלק מהיד, וענף הוא חלק מהעץ."
+ },
+ {
+  "id": "V02",
+  "domain": "verbal",
+  "subtype": "אנלוגיה מילולית",
+  "difficulty": 2,
+  "stem": "השלימו את המילה החסרה, כך שהקשר בזוג השני יהיה כמו בזוג הראשון.",
+  "pair": [
+   "סנדלר : נעליים",
+   "חייט : ?"
+  ],
+  "series": null,
+  "figure": null,
+  "options": [
+   {
+    "text": "מספריים"
+   },
+   {
+    "text": "חוטים"
+   },
+   {
+    "text": "בגדים"
+   },
+   {
+    "text": "חנות"
+   }
+  ],
+  "answer": 2,
+  "hint": "מה הסנדלר עושה בנעליים?",
+  "explain": "סנדלר מתקן נעליים, וחייט תופר ומתקן בגדים. חוטים ומספריים הם רק הכלים שלו."
+ },
+ {
+  "id": "V03",
+  "domain": "verbal",
+  "subtype": "אנלוגיה מילולית",
+  "difficulty": 3,
+  "stem": "השלימו את המילה החסרה, כך שהקשר בזוג השני יהיה כמו בזוג הראשון.",
+  "pair": [
+   "קר : קפוא",
+   "חם : ?"
+  ],
+  "series": null,
+  "figure": null,
+  "options": [
+   {
+    "text": "נעים"
+   },
+   {
+    "text": "רותח"
+   },
+   {
+    "text": "פושר"
+   },
+   {
+    "text": "קריר"
+   }
+  ],
+  "answer": 1,
+  "hint": "קפוא הוא קר מאוד. מה חם מאוד?",
+  "explain": "קפוא הוא קר מאוד, ורותח הוא חם מאוד. פושר הוא רק קצת חם."
+ },
+ {
+  "id": "V04",
+  "domain": "verbal",
+  "subtype": "אנלוגיה מילולית",
+  "difficulty": 4,
+  "stem": "בחרו בזוג המילים שהקשר ביניהן דומה לקשר שבזוג הנתון.",
+  "pair": [
+   "מדחום : חום"
+  ],
+  "series": null,
+  "figure": null,
+  "options": [
+   {
+    "text": "משקפיים : עיניים"
+   },
+   {
+    "text": "מאזניים : פירות"
+   },
+   {
+    "text": "שעון : זמן"
+   },
+   {
+    "text": "מפה : טיול"
+   }
+  ],
+  "answer": 2,
+  "hint": "בשביל מה משתמשים במדחום?",
+  "explain": "מדחום מודד חום, ושעון מודד זמן. בשאר הזוגות המילה השנייה אינה הדבר שהמכשיר מודד."
+ },
+ {
+  "id": "V05",
+  "domain": "verbal",
+  "subtype": "השלמת משפטים",
+  "difficulty": 2,
+  "stem": "בחרו במילים שמשלימות את המשפט בצורה הטובה ביותר.",
+  "pair": null,
+  "series": "דנה ______ לקראת הטיול, ולכן הכינה את התיק כבר ______.",
+  "figure": null,
+  "options": [
+   {
+    "text": "נרדמה ; בבוקר"
+   },
+   {
+    "text": "התרגשה ; מראש"
+   },
+   {
+    "text": "התעצלה ; מראש"
+   },
+   {
+    "text": "התרגשה ; באיחור"
+   }
+  ],
+  "answer": 1,
+  "hint": "המילה \"ולכן\" אומרת שהחלק השני קורה בגלל החלק הראשון.",
+  "explain": "מי שמתרגשת לקראת טיול מתכוננת מוקדם, כלומר מראש. המילה \"ולכן\" מחברת בין הסיבה לתוצאה."
+ },
+ {
+  "id": "V06",
+  "domain": "verbal",
+  "subtype": "השלמת משפטים",
+  "difficulty": 3,
+  "stem": "בחרו במילים שמשלימות את המשפט בצורה הטובה ביותר.",
+  "pair": null,
+  "series": "______ הגשם הכבד, המשחק לא בוטל, והשחקנים המשיכו ______ על המגרש הרטוב.",
+  "figure": null,
+  "options": [
+   {
+    "text": "למרות ; לשחק"
+   },
+   {
+    "text": "למרות ; לנוח"
+   },
+   {
+    "text": "בגלל ; לשחק"
+   },
+   {
+    "text": "בזכות ; לרוץ"
+   }
+  ],
+  "answer": 0,
+  "hint": "ירד גשם כבד, ובכל זאת המשחק לא בוטל. איזו מילה מתאימה למצב כזה?",
+  "explain": "המשחק נמשך אף שירד גשם, ולכן מתאימה המילה \"למרות\". אם המשחק לא בוטל, השחקנים המשיכו לשחק."
+ },
+ {
+  "id": "V07",
+  "domain": "verbal",
+  "subtype": "השלמת משפטים",
+  "difficulty": 4,
+  "stem": "בחרו במילים שמשלימות את המשפט בצורה הטובה ביותר.",
+  "pair": null,
+  "series": "אף על פי שהמשימה הייתה ______, יובל לא ______ והמשיך לנסות עד שהצליח.",
+  "figure": null,
+  "options": [
+   {
+    "text": "פשוטה ; התייאש"
+   },
+   {
+    "text": "מסובכת ; התאמץ"
+   },
+   {
+    "text": "מסובכת ; התייאש"
+   },
+   {
+    "text": "קלה ; ויתר"
+   }
+  ],
+  "answer": 2,
+  "hint": "\"אף על פי ש...\" פותח משפט שבו קורה דבר מפתיע.",
+  "explain": "המשימה הייתה מסובכת, ובכל זאת יובל לא התייאש. כך מתאים גם ההמשך: הוא המשיך לנסות עד שהצליח."
+ },
+ {
+  "id": "V08",
+  "domain": "verbal",
+  "subtype": "השלמת משפטים",
+  "difficulty": 5,
+  "stem": "בחרו במילים שמשלימות את המשפט בצורה הטובה ביותר.",
+  "pair": null,
+  "series": "המדען היה ______ שהניסוי יצליח, אך התוצאות ______ אותו, והוא נאלץ לחשוב על רעיון ______.",
+  "figure": null,
+  "options": [
+   {
+    "text": "משוכנע ; שימחו ; חדש"
+   },
+   {
+    "text": "מודאג ; אכזבו ; ישן"
+   },
+   {
+    "text": "משוכנע ; הפתיעו ; חדש"
+   },
+   {
+    "text": "בטוח ; הרגיעו ; אחר"
+   }
+  ],
+  "answer": 2,
+  "hint": "המילה \"אך\" מראה שהתוצאות היו שונות ממה שהמדען ציפה.",
+  "explain": "המדען היה משוכנע שיצליח, אך קרה ההפך ממה שציפה: התוצאות הפתיעו אותו. לכן הוא נאלץ לחשוב על רעיון חדש."
+ },
+ {
+  "id": "V09",
+  "domain": "verbal",
+  "subtype": "יוצא דופן",
+  "difficulty": 2,
+  "stem": "איזו מילה יוצאת דופן?",
+  "pair": null,
+  "series": null,
+  "figure": null,
+  "options": [
+   {
+    "text": "גבורה"
+   },
+   {
+    "text": "פחד"
+   },
+   {
+    "text": "עוז"
+   },
+   {
+    "text": "אומץ"
+   }
+  ],
+  "answer": 1,
+  "hint": "לשלוש מהמילים יש משמעות דומה.",
+  "explain": "אומץ, גבורה ועוז הן מילים קרובות במשמעותן. פחד הוא ההפך מהן."
+ },
+ {
+  "id": "V10",
+  "domain": "verbal",
+  "subtype": "אוצר מילים",
+  "difficulty": 4,
+  "stem": "מה פירוש הביטוי \"בכובד ראש\"?",
+  "pair": null,
+  "series": null,
+  "figure": null,
+  "options": [
+   {
+    "text": "בכעס"
+   },
+   {
+    "text": "בעייפות"
+   },
+   {
+    "text": "ברצינות"
+   },
+   {
+    "text": "בעקשנות"
+   }
+  ],
+  "answer": 2,
+  "hint": "\"הוא חשב על ההצעה בכובד ראש לפני שהחליט.\"",
+  "explain": "לעשות משהו בכובד ראש פירושו לעשות אותו ברצינות ומתוך מחשבה."
+ },
+ {
+  "id": "Q01",
+  "domain": "quant",
+  "subtype": "בעיה מילולית",
+  "difficulty": 1,
+  "stem": "בספרייה יש 6 מדפים. על כל מדף מונחים 24 ספרים. כמה ספרים יש בספרייה בסך הכול?",
+  "pair": null,
+  "series": null,
+  "figure": null,
+  "options": [
+   {
+    "text": "124 ספרים"
+   },
+   {
+    "text": "164 ספרים"
+   },
+   {
+    "text": "30 ספרים"
+   },
+   {
+    "text": "144 ספרים"
+   }
+  ],
+  "answer": 3,
+  "hint": "אותו מספר ספרים חוזר 6 פעמים.",
+  "explain": "6 × 24 = 144. אפשר לחשב 6 × 20 = 120 ועוד 6 × 4 = 24."
+ },
+ {
+  "id": "Q02",
+  "domain": "quant",
+  "subtype": "בעיה מילולית",
+  "difficulty": 2,
+  "stem": "לנועה היו 150 שקלים. היא קנתה 3 ספרים, וכל ספר עלה 35 שקלים. כמה כסף נשאר לנועה?",
+  "pair": null,
+  "series": null,
+  "figure": null,
+  "options": [
+   {
+    "text": "115 שקלים"
+   },
+   {
+    "text": "55 שקלים"
+   },
+   {
+    "text": "45 שקלים"
+   },
+   {
+    "text": "105 שקלים"
+   }
+  ],
+  "answer": 2,
+  "hint": "קודם חשבו כמה עלו שלושת הספרים יחד.",
+  "explain": "שלושת הספרים עלו 3 × 35 = 105 שקלים. נשארו 150 − 105 = 45 שקלים."
+ },
+ {
+  "id": "Q03",
+  "domain": "quant",
+  "subtype": "בעיה מילולית",
+  "difficulty": 3,
+  "stem": "מאפייה אופה 45 לחמניות בכל שעה. בימי שישי היא אופה בכל שעה פי 3 לחמניות. כמה לחמניות תאפה המאפייה ביום שישי במשך 6 שעות?",
+  "pair": null,
+  "series": null,
+  "figure": null,
+  "options": [
+   {
+    "text": "135 לחמניות"
+   },
+   {
+    "text": "720 לחמניות"
+   },
+   {
+    "text": "270 לחמניות"
+   },
+   {
+    "text": "810 לחמניות"
+   }
+  ],
+  "answer": 3,
+  "hint": "כמה לחמניות נאפות בשעה אחת ביום שישי?",
+  "explain": "ביום שישי נאפות 45 × 3 = 135 לחמניות בשעה. בשש שעות: 135 × 6 = 810."
+ },
+ {
+  "id": "Q04",
+  "domain": "quant",
+  "subtype": "בעיה מילולית",
+  "difficulty": 4,
+  "stem": "רכבת יצאה מהתחנה בשעה 9:40 והגיעה ליעדה בשעה 12:15. בדרך היא עצרה פעמיים, 10 דקות בכל עצירה. כמה זמן הייתה הרכבת בתנועה?",
+  "pair": null,
+  "series": null,
+  "figure": null,
+  "options": [
+   {
+    "text": "שעתיים ו-25 דקות"
+   },
+   {
+    "text": "שעתיים ו-55 דקות"
+   },
+   {
+    "text": "שעתיים ו-35 דקות"
+   },
+   {
+    "text": "שעתיים ורבע"
+   }
+  ],
+  "answer": 3,
+  "hint": "חשבו כמה זמן עבר מהיציאה עד ההגעה, ואז הורידו את זמן העצירות.",
+  "explain": "מ-9:40 עד 12:15 עברו שעתיים ו-35 דקות. העצירות נמשכו 2 × 10 = 20 דקות. נשארות שעתיים ו-15 דקות, כלומר שעתיים ורבע."
+ },
+ {
+  "id": "Q05",
+  "domain": "quant",
+  "subtype": "בעיה מילולית",
+  "difficulty": 5,
+  "stem": "לאורי ולתמר יש יחד 48 קלפים. לאורי יש 12 קלפים יותר מאשר לתמר. כמה קלפים יש לתמר?",
+  "pair": null,
+  "series": null,
+  "figure": null,
+  "options": [
+   {
+    "text": "36 קלפים"
+   },
+   {
+    "text": "18 קלפים"
+   },
+   {
+    "text": "24 קלפים"
+   },
+   {
+    "text": "30 קלפים"
+   }
+  ],
+  "answer": 1,
+  "hint": "אם נוריד את 12 הקלפים העודפים של אורי, לשניהם יהיה אותו מספר קלפים.",
+  "explain": "מורידים את 12 הקלפים העודפים: 48 − 12 = 36. מחלקים שווה בשווה: 36 : 2 = 18. לתמר 18 קלפים ולאורי 30."
+ },
+ {
+  "id": "Q06",
+  "domain": "quant",
+  "subtype": "סדרת מספרים",
+  "difficulty": 2,
+  "stem": "איזה מספר ממשיך את הסדרה?",
+  "pair": null,
+  "series": "4, 9, 14, 19, ?",
+  "figure": null,
+  "options": [
+   {
+    "text": "29"
+   },
+   {
+    "text": "24"
+   },
+   {
+    "text": "25"
+   },
+   {
+    "text": "23"
+   }
+  ],
+  "answer": 1,
+  "hint": "בכמה גדל כל מספר לעומת המספר שלפניו?",
+  "explain": "בכל שלב מוסיפים 5, ולכן אחרי 19 מגיע המספר 24."
+ },
+ {
+  "id": "Q07",
+  "domain": "quant",
+  "subtype": "סדרת מספרים",
+  "difficulty": 4,
+  "stem": "איזה מספר ממשיך את הסדרה?",
+  "pair": null,
+  "series": "3, 4, 6, 9, 13, ?",
+  "figure": null,
+  "options": [
+   {
+    "text": "16"
+   },
+   {
+    "text": "17"
+   },
+   {
+    "text": "19"
+   },
+   {
+    "text": "18"
+   }
+  ],
+  "answer": 3,
+  "hint": "בדקו את ההפרשים בין מספר למספר. גם הם יוצרים סדרה.",
+  "explain": "ההפרשים בין המספרים גדלים באחד בכל שלב: 1, 2, 3, 4. ההפרש הבא הוא 5, ולכן 13 + 5 = 18."
+ },
+ {
+  "id": "Q08",
+  "domain": "quant",
+  "subtype": "מספר חסר בצורה",
+  "difficulty": 2,
+  "stem": "באותו חוק נבנו שלוש הצורות. איזה מספר חסר?",
+  "pair": null,
+  "series": null,
+  "figure": {
+   "kind": "numfig",
+   "cells": [
+    "<svg viewBox=\"0 0 140 130\" class=\"fig numfig\" role=\"img\"><polygon points=\"70,24 126,112 14,112\" class=\"st f-paper\"/><circle cx=\"70\" cy=\"24\" r=\"14\" class=\"st f-paper\"/><text x=\"70\" y=\"24.5\" class=\"num\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"central\">3</text><circle cx=\"126\" cy=\"112\" r=\"14\" class=\"st f-paper\"/><text x=\"126\" y=\"112.5\" class=\"num\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"central\">4</text><circle cx=\"14\" cy=\"112\" r=\"14\" class=\"st f-paper\"/><text x=\"14\" y=\"112.5\" class=\"num\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"central\">5</text><text x=\"70\" y=\"84\" class=\"num strong\" font-size=\"22\" text-anchor=\"middle\" dominant-baseline=\"central\">12</text></svg>",
+    "<svg viewBox=\"0 0 140 130\" class=\"fig numfig\" role=\"img\"><polygon points=\"70,24 126,112 14,112\" class=\"st f-paper\"/><circle cx=\"70\" cy=\"24\" r=\"14\" class=\"st f-paper\"/><text x=\"70\" y=\"24.5\" class=\"num\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"central\">6</text><circle cx=\"126\" cy=\"112\" r=\"14\" class=\"st f-paper\"/><text x=\"126\" y=\"112.5\" class=\"num\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"central\">7</text><circle cx=\"14\" cy=\"112\" r=\"14\" class=\"st f-paper\"/><text x=\"14\" y=\"112.5\" class=\"num\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"central\">2</text><text x=\"70\" y=\"84\" class=\"num strong\" font-size=\"22\" text-anchor=\"middle\" dominant-baseline=\"central\">15</text></svg>",
+    "<svg viewBox=\"0 0 140 130\" class=\"fig numfig\" role=\"img\"><polygon points=\"70,24 126,112 14,112\" class=\"st f-paper\"/><circle cx=\"70\" cy=\"24\" r=\"14\" class=\"st f-paper\"/><text x=\"70\" y=\"24.5\" class=\"num\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"central\">8</text><circle cx=\"126\" cy=\"112\" r=\"14\" class=\"st f-paper\"/><text x=\"126\" y=\"112.5\" class=\"num\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"central\">9</text><circle cx=\"14\" cy=\"112\" r=\"14\" class=\"st f-paper\"/><text x=\"14\" y=\"112.5\" class=\"num\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"central\">5</text><text x=\"70\" y=\"84\" class=\"qm\" font-size=\"27\" text-anchor=\"middle\" dominant-baseline=\"central\">?</text></svg>"
+   ]
+  },
+  "options": [
+   {
+    "text": "17"
+   },
+   {
+    "text": "21"
+   },
+   {
+    "text": "23"
+   },
+   {
+    "text": "22"
+   }
+  ],
+  "answer": 3,
+  "hint": "מה הקשר בין שלושת המספרים שבפינות לבין המספר שבאמצע?",
+  "explain": "המספר שבאמצע הוא סכום המספרים שבפינות: 3 + 5 + 4 = 12, 6 + 2 + 7 = 15, ולכן 8 + 5 + 9 = 22."
+ },
+ {
+  "id": "Q09",
+  "domain": "quant",
+  "subtype": "מספר חסר בצורה",
+  "difficulty": 3,
+  "stem": "באותו חוק נבנו שלוש הצורות. איזה מספר חסר?",
+  "pair": null,
+  "series": null,
+  "figure": {
+   "kind": "numfig",
+   "cells": [
+    "<svg viewBox=\"0 0 140 130\" class=\"fig numfig\" role=\"img\"><line x1=\"42\" y1=\"48\" x2=\"60\" y2=\"84\" class=\"st\"/><line x1=\"98\" y1=\"48\" x2=\"80\" y2=\"84\" class=\"st\"/><circle cx=\"40\" cy=\"30\" r=\"20\" class=\"st f-paper\"/><circle cx=\"100\" cy=\"30\" r=\"20\" class=\"st f-paper\"/><rect x=\"38\" y=\"84\" width=\"64\" height=\"36\" rx=\"8\" class=\"st f-paper\"/><text x=\"40\" y=\"30.5\" class=\"num\" font-size=\"18\" text-anchor=\"middle\" dominant-baseline=\"central\">4</text><text x=\"100\" y=\"30.5\" class=\"num\" font-size=\"18\" text-anchor=\"middle\" dominant-baseline=\"central\">6</text><text x=\"70\" y=\"102.5\" class=\"num strong\" font-size=\"20\" text-anchor=\"middle\" dominant-baseline=\"central\">24</text></svg>",
+    "<svg viewBox=\"0 0 140 130\" class=\"fig numfig\" role=\"img\"><line x1=\"42\" y1=\"48\" x2=\"60\" y2=\"84\" class=\"st\"/><line x1=\"98\" y1=\"48\" x2=\"80\" y2=\"84\" class=\"st\"/><circle cx=\"40\" cy=\"30\" r=\"20\" class=\"st f-paper\"/><circle cx=\"100\" cy=\"30\" r=\"20\" class=\"st f-paper\"/><rect x=\"38\" y=\"84\" width=\"64\" height=\"36\" rx=\"8\" class=\"st f-paper\"/><text x=\"40\" y=\"30.5\" class=\"num\" font-size=\"18\" text-anchor=\"middle\" dominant-baseline=\"central\">7</text><text x=\"100\" y=\"30.5\" class=\"num\" font-size=\"18\" text-anchor=\"middle\" dominant-baseline=\"central\">5</text><text x=\"70\" y=\"102.5\" class=\"num strong\" font-size=\"20\" text-anchor=\"middle\" dominant-baseline=\"central\">35</text></svg>",
+    "<svg viewBox=\"0 0 140 130\" class=\"fig numfig\" role=\"img\"><line x1=\"42\" y1=\"48\" x2=\"60\" y2=\"84\" class=\"st\"/><line x1=\"98\" y1=\"48\" x2=\"80\" y2=\"84\" class=\"st\"/><circle cx=\"40\" cy=\"30\" r=\"20\" class=\"st f-paper\"/><circle cx=\"100\" cy=\"30\" r=\"20\" class=\"st f-paper\"/><rect x=\"38\" y=\"84\" width=\"64\" height=\"36\" rx=\"8\" class=\"st f-paper\"/><text x=\"40\" y=\"30.5\" class=\"num\" font-size=\"18\" text-anchor=\"middle\" dominant-baseline=\"central\">8</text><text x=\"100\" y=\"30.5\" class=\"qm\" font-size=\"23\" text-anchor=\"middle\" dominant-baseline=\"central\">?</text><text x=\"70\" y=\"102.5\" class=\"num strong\" font-size=\"20\" text-anchor=\"middle\" dominant-baseline=\"central\">72</text></svg>"
+   ]
+  },
+  "options": [
+   {
+    "text": "64"
+   },
+   {
+    "text": "8"
+   },
+   {
+    "text": "7"
+   },
+   {
+    "text": "9"
+   }
+  ],
+  "answer": 3,
+  "hint": "איך מקבלים את המספר שבמלבן משני המספרים שבעיגולים?",
+  "explain": "המספר שבמלבן הוא מכפלת המספרים שבעיגולים: 4 × 6 = 24, 7 × 5 = 35. לכן 8 כפול המספר החסר שווה 72, והמספר החסר הוא 9."
+ },
+ {
+  "id": "Q10",
+  "domain": "quant",
+  "subtype": "מספר חסר בצורה",
+  "difficulty": 5,
+  "stem": "באותו חוק נבנו שלוש הצורות. איזה מספר חסר?",
+  "pair": null,
+  "series": null,
+  "figure": {
+   "kind": "numfig",
+   "cells": [
+    "<svg viewBox=\"0 0 140 130\" class=\"fig numfig\" role=\"img\"><polygon points=\"70,24 126,112 14,112\" class=\"st f-paper\"/><circle cx=\"70\" cy=\"24\" r=\"14\" class=\"st f-paper\"/><text x=\"70\" y=\"24.5\" class=\"num\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"central\">2</text><circle cx=\"126\" cy=\"112\" r=\"14\" class=\"st f-paper\"/><text x=\"126\" y=\"112.5\" class=\"num\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"central\">4</text><circle cx=\"14\" cy=\"112\" r=\"14\" class=\"st f-paper\"/><text x=\"14\" y=\"112.5\" class=\"num\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"central\">3</text><text x=\"70\" y=\"84\" class=\"num strong\" font-size=\"22\" text-anchor=\"middle\" dominant-baseline=\"central\">14</text></svg>",
+    "<svg viewBox=\"0 0 140 130\" class=\"fig numfig\" role=\"img\"><polygon points=\"70,24 126,112 14,112\" class=\"st f-paper\"/><circle cx=\"70\" cy=\"24\" r=\"14\" class=\"st f-paper\"/><text x=\"70\" y=\"24.5\" class=\"num\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"central\">3</text><circle cx=\"126\" cy=\"112\" r=\"14\" class=\"st f-paper\"/><text x=\"126\" y=\"112.5\" class=\"num\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"central\">1</text><circle cx=\"14\" cy=\"112\" r=\"14\" class=\"st f-paper\"/><text x=\"14\" y=\"112.5\" class=\"num\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"central\">5</text><text x=\"70\" y=\"84\" class=\"num strong\" font-size=\"22\" text-anchor=\"middle\" dominant-baseline=\"central\">18</text></svg>",
+    "<svg viewBox=\"0 0 140 130\" class=\"fig numfig\" role=\"img\"><polygon points=\"70,24 126,112 14,112\" class=\"st f-paper\"/><circle cx=\"70\" cy=\"24\" r=\"14\" class=\"st f-paper\"/><text x=\"70\" y=\"24.5\" class=\"num\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"central\">4</text><circle cx=\"126\" cy=\"112\" r=\"14\" class=\"st f-paper\"/><text x=\"126\" y=\"112.5\" class=\"num\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"central\">6</text><circle cx=\"14\" cy=\"112\" r=\"14\" class=\"st f-paper\"/><text x=\"14\" y=\"112.5\" class=\"num\" font-size=\"15\" text-anchor=\"middle\" dominant-baseline=\"central\">2</text><text x=\"70\" y=\"84\" class=\"qm\" font-size=\"27\" text-anchor=\"middle\" dominant-baseline=\"central\">?</text></svg>"
+   ]
+  },
+  "options": [
+   {
+    "text": "48"
+   },
+   {
+    "text": "12"
+   },
+   {
+    "text": "32"
+   },
+   {
+    "text": "16"
+   }
+  ],
+  "answer": 2,
+  "hint": "נסו לחבר את שני המספרים שבבסיס המשולש. מה עושים אחר כך עם המספר שבראש?",
+  "explain": "מחברים את שני המספרים שבבסיס וכופלים במספר שבראש: (3 + 4) × 2 = 14, (5 + 1) × 3 = 18, ולכן (2 + 6) × 4 = 32."
+ },
+ {
+  "id": "F01",
+  "domain": "figural",
+  "subtype": "סדרה צורנית",
+  "difficulty": 1,
+  "stem": "איזו צורה ממשיכה את הסדרה?",
+  "pair": null,
+  "series": null,
+  "figure": {
+   "kind": "series",
+   "cells": [
+    "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,50.0) rotate(0)\"><polygon points=\"0.0,-30.0 18.6,-3.6 7.2,-3.6 7.2,30.0 -7.2,30.0 -7.2,-3.6 -18.6,-3.6\" class=\"st f-paper\"/></g></svg>",
+    "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,50.0) rotate(45)\"><polygon points=\"0.0,-30.0 18.6,-3.6 7.2,-3.6 7.2,30.0 -7.2,30.0 -7.2,-3.6 -18.6,-3.6\" class=\"st f-paper\"/></g></svg>",
+    "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,50.0) rotate(90)\"><polygon points=\"0.0,-30.0 18.6,-3.6 7.2,-3.6 7.2,30.0 -7.2,30.0 -7.2,-3.6 -18.6,-3.6\" class=\"st f-paper\"/></g></svg>",
+    "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,50.0) rotate(135)\"><polygon points=\"0.0,-30.0 18.6,-3.6 7.2,-3.6 7.2,30.0 -7.2,30.0 -7.2,-3.6 -18.6,-3.6\" class=\"st f-paper\"/></g></svg>"
+   ]
+  },
+  "options": [
+   {
+    "svg": "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,50.0) rotate(180)\"><polygon points=\"0.0,-30.0 18.6,-3.6 7.2,-3.6 7.2,30.0 -7.2,30.0 -7.2,-3.6 -18.6,-3.6\" class=\"st f-paper\"/></g></svg>"
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,50.0) rotate(0)\"><polygon points=\"0.0,-30.0 18.6,-3.6 7.2,-3.6 7.2,30.0 -7.2,30.0 -7.2,-3.6 -18.6,-3.6\" class=\"st f-paper\"/></g></svg>"
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,50.0) rotate(90)\"><polygon points=\"0.0,-30.0 18.6,-3.6 7.2,-3.6 7.2,30.0 -7.2,30.0 -7.2,-3.6 -18.6,-3.6\" class=\"st f-paper\"/></g></svg>"
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,50.0) rotate(225)\"><polygon points=\"0.0,-30.0 18.6,-3.6 7.2,-3.6 7.2,30.0 -7.2,30.0 -7.2,-3.6 -18.6,-3.6\" class=\"st f-paper\"/></g></svg>"
+   }
+  ],
+  "answer": 0,
+  "hint": "לאן פונה החץ בכל שלב? בכמה הוא מסתובב?",
+  "explain": "בכל שלב החץ מסתובב שמינית סיבוב בכיוון השעון. אחרי חץ שפונה ימינה ולמטה מגיע חץ שפונה למטה."
+ },
+ {
+  "id": "F02",
+  "domain": "figural",
+  "subtype": "סדרה צורנית",
+  "difficulty": 2,
+  "stem": "איזו צורה ממשיכה את הסדרה?",
+  "pair": null,
+  "series": null,
+  "figure": {
+   "kind": "series",
+   "cells": [
+    "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,50.0) rotate(0)\"><circle r=\"40.0\" class=\"st f-paper\"/></g><g transform=\"translate(50.0,50.0) rotate(0)\"><circle r=\"5.0\" class=\"f-ink\"/></g></svg>",
+    "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,50.0) rotate(0)\"><rect x=\"-34.4\" y=\"-34.4\" width=\"68.8\" height=\"68.8\" class=\"st f-paper\"/></g><g transform=\"translate(37.0,50.0) rotate(0)\"><circle r=\"5.0\" class=\"f-ink\"/></g><g transform=\"translate(63.0,50.0) rotate(0)\"><circle r=\"5.0\" class=\"f-ink\"/></g></svg>",
+    "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,50.0) rotate(0)\"><circle r=\"40.0\" class=\"st f-paper\"/></g><g transform=\"translate(50.0,37.0) rotate(0)\"><circle r=\"5.0\" class=\"f-ink\"/></g><g transform=\"translate(37.0,63.0) rotate(0)\"><circle r=\"5.0\" class=\"f-ink\"/></g><g transform=\"translate(63.0,63.0) rotate(0)\"><circle r=\"5.0\" class=\"f-ink\"/></g></svg>",
+    "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,50.0) rotate(0)\"><rect x=\"-34.4\" y=\"-34.4\" width=\"68.8\" height=\"68.8\" class=\"st f-paper\"/></g><g transform=\"translate(37.0,37.0) rotate(0)\"><circle r=\"5.0\" class=\"f-ink\"/></g><g transform=\"translate(63.0,37.0) rotate(0)\"><circle r=\"5.0\" class=\"f-ink\"/></g><g transform=\"translate(37.0,63.0) rotate(0)\"><circle r=\"5.0\" class=\"f-ink\"/></g><g transform=\"translate(63.0,63.0) rotate(0)\"><circle r=\"5.0\" class=\"f-ink\"/></g></svg>"
+   ]
+  },
+  "options": [
+   {
+    "svg": "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,50.0) rotate(0)\"><circle r=\"40.0\" class=\"st f-paper\"/></g><g transform=\"translate(37.0,37.0) rotate(0)\"><circle r=\"5.0\" class=\"f-ink\"/></g><g transform=\"translate(63.0,37.0) rotate(0)\"><circle r=\"5.0\" class=\"f-ink\"/></g><g transform=\"translate(37.0,50.0) rotate(0)\"><circle r=\"5.0\" class=\"f-ink\"/></g><g transform=\"translate(63.0,50.0) rotate(0)\"><circle r=\"5.0\" class=\"f-ink\"/></g><g transform=\"translate(37.0,63.0) rotate(0)\"><circle r=\"5.0\" class=\"f-ink\"/></g><g transform=\"translate(63.0,63.0) rotate(0)\"><circle r=\"5.0\" class=\"f-ink\"/></g></svg>"
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,50.0) rotate(0)\"><rect x=\"-34.4\" y=\"-34.4\" width=\"68.8\" height=\"68.8\" class=\"st f-paper\"/></g><g transform=\"translate(37.0,37.0) rotate(0)\"><circle r=\"5.0\" class=\"f-ink\"/></g><g transform=\"translate(63.0,37.0) rotate(0)\"><circle r=\"5.0\" class=\"f-ink\"/></g><g transform=\"translate(50.0,50.0) rotate(0)\"><circle r=\"5.0\" class=\"f-ink\"/></g><g transform=\"translate(37.0,63.0) rotate(0)\"><circle r=\"5.0\" class=\"f-ink\"/></g><g transform=\"translate(63.0,63.0) rotate(0)\"><circle r=\"5.0\" class=\"f-ink\"/></g></svg>"
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,50.0) rotate(0)\"><circle r=\"40.0\" class=\"st f-paper\"/></g><g transform=\"translate(37.0,37.0) rotate(0)\"><circle r=\"5.0\" class=\"f-ink\"/></g><g transform=\"translate(63.0,37.0) rotate(0)\"><circle r=\"5.0\" class=\"f-ink\"/></g><g transform=\"translate(50.0,50.0) rotate(0)\"><circle r=\"5.0\" class=\"f-ink\"/></g><g transform=\"translate(37.0,63.0) rotate(0)\"><circle r=\"5.0\" class=\"f-ink\"/></g><g transform=\"translate(63.0,63.0) rotate(0)\"><circle r=\"5.0\" class=\"f-ink\"/></g></svg>"
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,50.0) rotate(0)\"><circle r=\"40.0\" class=\"st f-paper\"/></g><g transform=\"translate(37.0,37.0) rotate(0)\"><circle r=\"5.0\" class=\"f-ink\"/></g><g transform=\"translate(63.0,37.0) rotate(0)\"><circle r=\"5.0\" class=\"f-ink\"/></g><g transform=\"translate(37.0,63.0) rotate(0)\"><circle r=\"5.0\" class=\"f-ink\"/></g><g transform=\"translate(63.0,63.0) rotate(0)\"><circle r=\"5.0\" class=\"f-ink\"/></g></svg>"
+   }
+  ],
+  "answer": 2,
+  "hint": "בדקו שני דברים: את הצורה החיצונית ואת מספר הנקודות.",
+  "explain": "הצורה החיצונית מתחלפת לסירוגין: עיגול, ריבוע, עיגול, ריבוע. מספר הנקודות גדל באחת בכל שלב. לכן הצורה הבאה היא עיגול עם 5 נקודות."
+ },
+ {
+  "id": "F03",
+  "domain": "figural",
+  "subtype": "סדרה צורנית",
+  "difficulty": 3,
+  "stem": "איזו צורה ממשיכה את הסדרה?",
+  "pair": null,
+  "series": null,
+  "figure": {
+   "kind": "series",
+   "cells": [
+    "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,52.0) rotate(0)\"><polygon points=\"0.0,-24.0 21.6,17.3 -21.6,17.3\" class=\"st f-paper\"/></g><g transform=\"translate(18.0,18.0) rotate(0)\"><circle r=\"8.0\" class=\"f-ink\"/></g></svg>",
+    "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,52.0) rotate(0)\"><rect x=\"-20.6\" y=\"-20.6\" width=\"41.3\" height=\"41.3\" class=\"st f-paper\"/></g><g transform=\"translate(82.0,18.0) rotate(0)\"><circle r=\"8.0\" class=\"f-ink\"/></g></svg>",
+    "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,52.0) rotate(0)\"><circle r=\"24.0\" class=\"st f-paper\"/></g><g transform=\"translate(82.0,82.0) rotate(0)\"><circle r=\"8.0\" class=\"f-ink\"/></g></svg>",
+    "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,52.0) rotate(0)\"><polygon points=\"0.0,-24.0 21.6,17.3 -21.6,17.3\" class=\"st f-paper\"/></g><g transform=\"translate(18.0,82.0) rotate(0)\"><circle r=\"8.0\" class=\"f-ink\"/></g></svg>"
+   ]
+  },
+  "options": [
+   {
+    "svg": "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,52.0) rotate(0)\"><rect x=\"-20.6\" y=\"-20.6\" width=\"41.3\" height=\"41.3\" class=\"st f-paper\"/></g><g transform=\"translate(18.0,82.0) rotate(0)\"><circle r=\"8.0\" class=\"f-ink\"/></g></svg>"
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,52.0) rotate(0)\"><rect x=\"-20.6\" y=\"-20.6\" width=\"41.3\" height=\"41.3\" class=\"st f-paper\"/></g><g transform=\"translate(18.0,18.0) rotate(0)\"><circle r=\"8.0\" class=\"f-ink\"/></g></svg>"
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,52.0) rotate(0)\"><circle r=\"24.0\" class=\"st f-paper\"/></g><g transform=\"translate(18.0,18.0) rotate(0)\"><circle r=\"8.0\" class=\"f-ink\"/></g></svg>"
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,52.0) rotate(0)\"><polygon points=\"0.0,-24.0 21.6,17.3 -21.6,17.3\" class=\"st f-paper\"/></g><g transform=\"translate(18.0,18.0) rotate(0)\"><circle r=\"8.0\" class=\"f-ink\"/></g></svg>"
+   }
+  ],
+  "answer": 1,
+  "hint": "הנקודה השחורה זזה בקצב אחד, והצורה שבמרכז מתחלפת בקצב אחר.",
+  "explain": "הנקודה השחורה עוברת בכל שלב לפינה הבאה בכיוון השעון, ולכן היא חוזרת לפינה השמאלית העליונה. הצורה שבמרכז מתחלפת בסדר קבוע: משולש, ריבוע, עיגול, ושוב משולש. אחרי משולש מגיע ריבוע."
+ },
+ {
+  "id": "F04",
+  "domain": "figural",
+  "subtype": "סדרה צורנית",
+  "difficulty": 4,
+  "stem": "איזו צורה ממשיכה את הסדרה?",
+  "pair": null,
+  "series": null,
+  "figure": {
+   "kind": "series",
+   "cells": [
+    "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><rect x=\"11\" y=\"11\" width=\"26\" height=\"26\" class=\"st f-ink\"/><rect x=\"37\" y=\"11\" width=\"26\" height=\"26\" class=\"st f-paper\"/><rect x=\"63\" y=\"11\" width=\"26\" height=\"26\" class=\"st f-paper\"/><rect x=\"11\" y=\"37\" width=\"26\" height=\"26\" class=\"st f-paper\"/><rect x=\"37\" y=\"37\" width=\"26\" height=\"26\" class=\"st f-paper\"/><rect x=\"63\" y=\"37\" width=\"26\" height=\"26\" class=\"st f-mid\"/><rect x=\"11\" y=\"63\" width=\"26\" height=\"26\" class=\"st f-paper\"/><rect x=\"37\" y=\"63\" width=\"26\" height=\"26\" class=\"st f-paper\"/><rect x=\"63\" y=\"63\" width=\"26\" height=\"26\" class=\"st f-paper\"/></svg>",
+    "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><rect x=\"11\" y=\"11\" width=\"26\" height=\"26\" class=\"st f-paper\"/><rect x=\"37\" y=\"11\" width=\"26\" height=\"26\" class=\"st f-ink\"/><rect x=\"63\" y=\"11\" width=\"26\" height=\"26\" class=\"st f-mid\"/><rect x=\"11\" y=\"37\" width=\"26\" height=\"26\" class=\"st f-paper\"/><rect x=\"37\" y=\"37\" width=\"26\" height=\"26\" class=\"st f-paper\"/><rect x=\"63\" y=\"37\" width=\"26\" height=\"26\" class=\"st f-paper\"/><rect x=\"11\" y=\"63\" width=\"26\" height=\"26\" class=\"st f-paper\"/><rect x=\"37\" y=\"63\" width=\"26\" height=\"26\" class=\"st f-paper\"/><rect x=\"63\" y=\"63\" width=\"26\" height=\"26\" class=\"st f-paper\"/></svg>",
+    "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><rect x=\"11\" y=\"11\" width=\"26\" height=\"26\" class=\"st f-paper\"/><rect x=\"37\" y=\"11\" width=\"26\" height=\"26\" class=\"st f-mid\"/><rect x=\"63\" y=\"11\" width=\"26\" height=\"26\" class=\"st f-ink\"/><rect x=\"11\" y=\"37\" width=\"26\" height=\"26\" class=\"st f-paper\"/><rect x=\"37\" y=\"37\" width=\"26\" height=\"26\" class=\"st f-paper\"/><rect x=\"63\" y=\"37\" width=\"26\" height=\"26\" class=\"st f-paper\"/><rect x=\"11\" y=\"63\" width=\"26\" height=\"26\" class=\"st f-paper\"/><rect x=\"37\" y=\"63\" width=\"26\" height=\"26\" class=\"st f-paper\"/><rect x=\"63\" y=\"63\" width=\"26\" height=\"26\" class=\"st f-paper\"/></svg>",
+    "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><rect x=\"11\" y=\"11\" width=\"26\" height=\"26\" class=\"st f-mid\"/><rect x=\"37\" y=\"11\" width=\"26\" height=\"26\" class=\"st f-paper\"/><rect x=\"63\" y=\"11\" width=\"26\" height=\"26\" class=\"st f-paper\"/><rect x=\"11\" y=\"37\" width=\"26\" height=\"26\" class=\"st f-paper\"/><rect x=\"37\" y=\"37\" width=\"26\" height=\"26\" class=\"st f-paper\"/><rect x=\"63\" y=\"37\" width=\"26\" height=\"26\" class=\"st f-ink\"/><rect x=\"11\" y=\"63\" width=\"26\" height=\"26\" class=\"st f-paper\"/><rect x=\"37\" y=\"63\" width=\"26\" height=\"26\" class=\"st f-paper\"/><rect x=\"63\" y=\"63\" width=\"26\" height=\"26\" class=\"st f-paper\"/></svg>"
+   ]
+  },
+  "options": [
+   {
+    "svg": "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><rect x=\"11\" y=\"11\" width=\"26\" height=\"26\" class=\"st f-mid\"/><rect x=\"37\" y=\"11\" width=\"26\" height=\"26\" class=\"st f-paper\"/><rect x=\"63\" y=\"11\" width=\"26\" height=\"26\" class=\"st f-paper\"/><rect x=\"11\" y=\"37\" width=\"26\" height=\"26\" class=\"st f-paper\"/><rect x=\"37\" y=\"37\" width=\"26\" height=\"26\" class=\"st f-paper\"/><rect x=\"63\" y=\"37\" width=\"26\" height=\"26\" class=\"st f-paper\"/><rect x=\"11\" y=\"63\" width=\"26\" height=\"26\" class=\"st f-paper\"/><rect x=\"37\" y=\"63\" width=\"26\" height=\"26\" class=\"st f-paper\"/><rect x=\"63\" y=\"63\" width=\"26\" height=\"26\" class=\"st f-ink\"/></svg>"
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><rect x=\"11\" y=\"11\" width=\"26\" height=\"26\" class=\"st f-paper\"/><rect x=\"37\" y=\"11\" width=\"26\" height=\"26\" class=\"st f-mid\"/><rect x=\"63\" y=\"11\" width=\"26\" height=\"26\" class=\"st f-paper\"/><rect x=\"11\" y=\"37\" width=\"26\" height=\"26\" class=\"st f-paper\"/><rect x=\"37\" y=\"37\" width=\"26\" height=\"26\" class=\"st f-paper\"/><rect x=\"63\" y=\"37\" width=\"26\" height=\"26\" class=\"st f-paper\"/><rect x=\"11\" y=\"63\" width=\"26\" height=\"26\" class=\"st f-paper\"/><rect x=\"37\" y=\"63\" width=\"26\" height=\"26\" class=\"st f-paper\"/><rect x=\"63\" y=\"63\" width=\"26\" height=\"26\" class=\"st f-ink\"/></svg>"
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><rect x=\"11\" y=\"11\" width=\"26\" height=\"26\" class=\"st f-paper\"/><rect x=\"37\" y=\"11\" width=\"26\" height=\"26\" class=\"st f-paper\"/><rect x=\"63\" y=\"11\" width=\"26\" height=\"26\" class=\"st f-paper\"/><rect x=\"11\" y=\"37\" width=\"26\" height=\"26\" class=\"st f-mid\"/><rect x=\"37\" y=\"37\" width=\"26\" height=\"26\" class=\"st f-paper\"/><rect x=\"63\" y=\"37\" width=\"26\" height=\"26\" class=\"st f-paper\"/><rect x=\"11\" y=\"63\" width=\"26\" height=\"26\" class=\"st f-paper\"/><rect x=\"37\" y=\"63\" width=\"26\" height=\"26\" class=\"st f-ink\"/><rect x=\"63\" y=\"63\" width=\"26\" height=\"26\" class=\"st f-paper\"/></svg>"
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><rect x=\"11\" y=\"11\" width=\"26\" height=\"26\" class=\"st f-paper\"/><rect x=\"37\" y=\"11\" width=\"26\" height=\"26\" class=\"st f-paper\"/><rect x=\"63\" y=\"11\" width=\"26\" height=\"26\" class=\"st f-paper\"/><rect x=\"11\" y=\"37\" width=\"26\" height=\"26\" class=\"st f-mid\"/><rect x=\"37\" y=\"37\" width=\"26\" height=\"26\" class=\"st f-paper\"/><rect x=\"63\" y=\"37\" width=\"26\" height=\"26\" class=\"st f-paper\"/><rect x=\"11\" y=\"63\" width=\"26\" height=\"26\" class=\"st f-paper\"/><rect x=\"37\" y=\"63\" width=\"26\" height=\"26\" class=\"st f-paper\"/><rect x=\"63\" y=\"63\" width=\"26\" height=\"26\" class=\"st f-ink\"/></svg>"
+   }
+  ],
+  "answer": 3,
+  "hint": "עקבו בנפרד אחרי המשבצת השחורה ואחרי המשבצת האפורה.",
+  "explain": "המשבצת השחורה מתקדמת בכל שלב משבצת אחת בכיוון השעון, לאורך שולי הלוח. המשבצת האפורה מתקדמת משבצת אחת נגד כיוון השעון."
+ },
+ {
+  "id": "F05",
+  "domain": "figural",
+  "subtype": "סדרה צורנית",
+  "difficulty": 5,
+  "stem": "איזו צורה ממשיכה את הסדרה?",
+  "pair": null,
+  "series": null,
+  "figure": {
+   "kind": "series",
+   "cells": [
+    "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,50.0) rotate(0)\"><circle r=\"36.0\" class=\"st f-paper\"/></g><line x1=\"50\" y1=\"50\" x2=\"50.0\" y2=\"14.0\" class=\"st\"/><g transform=\"translate(50.0,50.0) rotate(0)\"><circle r=\"3.5\" class=\"f-ink\"/></g><g transform=\"translate(50.0,14.0) rotate(0)\"><circle r=\"8.0\" class=\"f-ink\"/></g></svg>",
+    "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,50.0) rotate(0)\"><circle r=\"36.0\" class=\"st f-paper\"/></g><line x1=\"50\" y1=\"50\" x2=\"75.5\" y2=\"24.5\" class=\"st\"/><g transform=\"translate(50.0,50.0) rotate(0)\"><circle r=\"3.5\" class=\"f-ink\"/></g><g transform=\"translate(75.5,24.5) rotate(0)\"><circle r=\"8.0\" class=\"f-ink\"/></g></svg>",
+    "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,50.0) rotate(0)\"><circle r=\"36.0\" class=\"st f-paper\"/></g><line x1=\"50\" y1=\"50\" x2=\"75.5\" y2=\"75.5\" class=\"st\"/><g transform=\"translate(50.0,50.0) rotate(0)\"><circle r=\"3.5\" class=\"f-ink\"/></g><g transform=\"translate(75.5,75.5) rotate(0)\"><circle r=\"8.0\" class=\"f-ink\"/></g></svg>",
+    "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,50.0) rotate(0)\"><circle r=\"36.0\" class=\"st f-paper\"/></g><line x1=\"50\" y1=\"50\" x2=\"14.0\" y2=\"50.0\" class=\"st\"/><g transform=\"translate(50.0,50.0) rotate(0)\"><circle r=\"3.5\" class=\"f-ink\"/></g><g transform=\"translate(14.0,50.0) rotate(0)\"><circle r=\"8.0\" class=\"f-ink\"/></g></svg>"
+   ]
+  },
+  "options": [
+   {
+    "svg": "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,50.0) rotate(0)\"><circle r=\"36.0\" class=\"st f-paper\"/></g><line x1=\"50\" y1=\"50\" x2=\"86.0\" y2=\"50.0\" class=\"st\"/><g transform=\"translate(50.0,50.0) rotate(0)\"><circle r=\"3.5\" class=\"f-ink\"/></g><g transform=\"translate(86.0,50.0) rotate(0)\"><circle r=\"8.0\" class=\"f-ink\"/></g></svg>"
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,50.0) rotate(0)\"><circle r=\"36.0\" class=\"st f-paper\"/></g><line x1=\"50\" y1=\"50\" x2=\"75.5\" y2=\"24.5\" class=\"st\"/><g transform=\"translate(50.0,50.0) rotate(0)\"><circle r=\"3.5\" class=\"f-ink\"/></g><g transform=\"translate(75.5,24.5) rotate(0)\"><circle r=\"8.0\" class=\"f-ink\"/></g></svg>"
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,50.0) rotate(0)\"><circle r=\"36.0\" class=\"st f-paper\"/></g><line x1=\"50\" y1=\"50\" x2=\"24.5\" y2=\"24.5\" class=\"st\"/><g transform=\"translate(50.0,50.0) rotate(0)\"><circle r=\"3.5\" class=\"f-ink\"/></g><g transform=\"translate(24.5,24.5) rotate(0)\"><circle r=\"8.0\" class=\"f-ink\"/></g></svg>"
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,50.0) rotate(0)\"><circle r=\"36.0\" class=\"st f-paper\"/></g><line x1=\"50\" y1=\"50\" x2=\"50.0\" y2=\"14.0\" class=\"st\"/><g transform=\"translate(50.0,50.0) rotate(0)\"><circle r=\"3.5\" class=\"f-ink\"/></g><g transform=\"translate(50.0,14.0) rotate(0)\"><circle r=\"8.0\" class=\"f-ink\"/></g></svg>"
+   }
+  ],
+  "answer": 0,
+  "hint": "המחוג לא מסתובב באותה מידה בכל שלב. בכמה הוא מסתובב בכל פעם?",
+  "explain": "המחוג מסתובב בכיוון השעון, ובכל שלב קצת יותר: שמינית סיבוב, אחר כך רבע סיבוב, אחר כך שלוש שמיניות. בשלב הבא הוא מסתובב חצי סיבוב, ולכן הוא עובר מצד שמאל לצד ימין."
+ },
+ {
+  "id": "F06",
+  "domain": "figural",
+  "subtype": "אנלוגיה צורנית",
+  "difficulty": 2,
+  "stem": "איזו צורה משלימה את הזוג השני, לפי אותו קשר שבזוג הראשון?",
+  "pair": null,
+  "series": null,
+  "figure": {
+   "kind": "analogy",
+   "cells": [
+    "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,50.0) rotate(0)\"><rect x=\"-31.0\" y=\"-31.0\" width=\"61.9\" height=\"61.9\" class=\"st f-paper\"/></g></svg>",
+    "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,50.0) rotate(0)\"><rect x=\"-14.6\" y=\"-14.6\" width=\"29.2\" height=\"29.2\" class=\"st f-ink\"/></g></svg>",
+    "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,52.0) rotate(0)\"><polygon points=\"0.0,-36.0 32.4,25.9 -32.4,25.9\" class=\"st f-paper\"/></g></svg>"
+   ]
+  },
+  "options": [
+   {
+    "svg": "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,52.0) rotate(0)\"><polygon points=\"0.0,-17.0 15.3,12.2 -15.3,12.2\" class=\"st f-paper\"/></g></svg>"
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,50.0) rotate(0)\"><rect x=\"-14.6\" y=\"-14.6\" width=\"29.2\" height=\"29.2\" class=\"st f-ink\"/></g></svg>"
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,52.0) rotate(0)\"><polygon points=\"0.0,-36.0 32.4,25.9 -32.4,25.9\" class=\"st f-ink\"/></g></svg>"
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,52.0) rotate(0)\"><polygon points=\"0.0,-17.0 15.3,12.2 -15.3,12.2\" class=\"st f-ink\"/></g></svg>"
+   }
+  ],
+  "answer": 3,
+  "hint": "מה השתנה בריבוע? יש שני שינויים.",
+  "explain": "הצורה קטֵנה ונצבעת בשחור. לכן המשולש הלבן הגדול הופך למשולש שחור קטן."
+ },
+ {
+  "id": "F07",
+  "domain": "figural",
+  "subtype": "אנלוגיה צורנית",
+  "difficulty": 3,
+  "stem": "איזו צורה משלימה את הזוג השני, לפי אותו קשר שבזוג הראשון?",
+  "pair": null,
+  "series": null,
+  "figure": {
+   "kind": "analogy",
+   "cells": [
+    "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,50.0) rotate(0)\"><rect x=\"-34.4\" y=\"-34.4\" width=\"68.8\" height=\"68.8\" class=\"st f-ink\"/></g><g transform=\"translate(50.0,50.0) rotate(0)\"><circle r=\"16.0\" class=\"st f-paper\"/></g></svg>",
+    "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,50.0) rotate(0)\"><rect x=\"-34.4\" y=\"-34.4\" width=\"68.8\" height=\"68.8\" class=\"st f-paper\"/></g><g transform=\"translate(50.0,50.0) rotate(0)\"><circle r=\"16.0\" class=\"st f-ink\"/></g></svg>",
+    "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,50.0) rotate(0)\"><circle r=\"40.0\" class=\"st f-ink\"/></g><g transform=\"translate(50.0,53.0) rotate(0)\"><polygon points=\"0.0,-16.0 14.4,11.5 -14.4,11.5\" class=\"st f-paper\"/></g></svg>"
+   ]
+  },
+  "options": [
+   {
+    "svg": "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,54.0) rotate(0)\"><polygon points=\"0.0,-40.0 36.0,28.8 -36.0,28.8\" class=\"st f-paper\"/></g><g transform=\"translate(50.0,56.0) rotate(0)\"><circle r=\"16.0\" class=\"st f-ink\"/></g></svg>"
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,50.0) rotate(0)\"><circle r=\"40.0\" class=\"st f-paper\"/></g><g transform=\"translate(50.0,53.0) rotate(0)\"><polygon points=\"0.0,-16.0 14.4,11.5 -14.4,11.5\" class=\"st f-paper\"/></g></svg>"
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,54.0) rotate(0)\"><polygon points=\"0.0,-40.0 36.0,28.8 -36.0,28.8\" class=\"st f-ink\"/></g><g transform=\"translate(50.0,56.0) rotate(0)\"><circle r=\"16.0\" class=\"st f-paper\"/></g></svg>"
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,50.0) rotate(0)\"><circle r=\"40.0\" class=\"st f-paper\"/></g><g transform=\"translate(50.0,53.0) rotate(0)\"><polygon points=\"0.0,-16.0 14.4,11.5 -14.4,11.5\" class=\"st f-ink\"/></g></svg>"
+   }
+  ],
+  "answer": 3,
+  "hint": "הצורות נשארות במקומן. מה קורה לצבעים?",
+  "explain": "הצבעים מתחלפים: מה שהיה שחור הופך ללבן, ומה שהיה לבן הופך לשחור. הצורות עצמן נשארות במקומן."
+ },
+ {
+  "id": "F08",
+  "domain": "figural",
+  "subtype": "אנלוגיה צורנית",
+  "difficulty": 4,
+  "stem": "איזו צורה משלימה את הזוג השני, לפי אותו קשר שבזוג הראשון?",
+  "pair": null,
+  "series": null,
+  "figure": {
+   "kind": "analogy",
+   "cells": [
+    "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,38.0) rotate(0)\"><polygon points=\"0.0,-24.0 14.9,-2.9 5.8,-2.9 5.8,24.0 -5.8,24.0 -5.8,-2.9 -14.9,-2.9\" class=\"st f-paper\"/></g><g transform=\"translate(43.0,84.0) rotate(0)\"><circle r=\"5.0\" class=\"f-ink\"/></g><g transform=\"translate(57.0,84.0) rotate(0)\"><circle r=\"5.0\" class=\"f-ink\"/></g></svg>",
+    "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,38.0) rotate(90)\"><polygon points=\"0.0,-24.0 14.9,-2.9 5.8,-2.9 5.8,24.0 -5.8,24.0 -5.8,-2.9 -14.9,-2.9\" class=\"st f-paper\"/></g><g transform=\"translate(36.0,84.0) rotate(0)\"><circle r=\"5.0\" class=\"f-ink\"/></g><g transform=\"translate(50.0,84.0) rotate(0)\"><circle r=\"5.0\" class=\"f-ink\"/></g><g transform=\"translate(64.0,84.0) rotate(0)\"><circle r=\"5.0\" class=\"f-ink\"/></g></svg>",
+    "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,38.0) rotate(180)\"><polygon points=\"0.0,-24.0 14.9,-2.9 5.8,-2.9 5.8,24.0 -5.8,24.0 -5.8,-2.9 -14.9,-2.9\" class=\"st f-paper\"/></g><g transform=\"translate(29.0,84.0) rotate(0)\"><circle r=\"5.0\" class=\"f-ink\"/></g><g transform=\"translate(43.0,84.0) rotate(0)\"><circle r=\"5.0\" class=\"f-ink\"/></g><g transform=\"translate(57.0,84.0) rotate(0)\"><circle r=\"5.0\" class=\"f-ink\"/></g><g transform=\"translate(71.0,84.0) rotate(0)\"><circle r=\"5.0\" class=\"f-ink\"/></g></svg>"
+   ]
+  },
+  "options": [
+   {
+    "svg": "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,38.0) rotate(270)\"><polygon points=\"0.0,-24.0 14.9,-2.9 5.8,-2.9 5.8,24.0 -5.8,24.0 -5.8,-2.9 -14.9,-2.9\" class=\"st f-paper\"/></g><g transform=\"translate(29.0,84.0) rotate(0)\"><circle r=\"5.0\" class=\"f-ink\"/></g><g transform=\"translate(43.0,84.0) rotate(0)\"><circle r=\"5.0\" class=\"f-ink\"/></g><g transform=\"translate(57.0,84.0) rotate(0)\"><circle r=\"5.0\" class=\"f-ink\"/></g><g transform=\"translate(71.0,84.0) rotate(0)\"><circle r=\"5.0\" class=\"f-ink\"/></g></svg>"
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,38.0) rotate(270)\"><polygon points=\"0.0,-24.0 14.9,-2.9 5.8,-2.9 5.8,24.0 -5.8,24.0 -5.8,-2.9 -14.9,-2.9\" class=\"st f-paper\"/></g><g transform=\"translate(22.0,84.0) rotate(0)\"><circle r=\"5.0\" class=\"f-ink\"/></g><g transform=\"translate(36.0,84.0) rotate(0)\"><circle r=\"5.0\" class=\"f-ink\"/></g><g transform=\"translate(50.0,84.0) rotate(0)\"><circle r=\"5.0\" class=\"f-ink\"/></g><g transform=\"translate(64.0,84.0) rotate(0)\"><circle r=\"5.0\" class=\"f-ink\"/></g><g transform=\"translate(78.0,84.0) rotate(0)\"><circle r=\"5.0\" class=\"f-ink\"/></g></svg>"
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,38.0) rotate(90)\"><polygon points=\"0.0,-24.0 14.9,-2.9 5.8,-2.9 5.8,24.0 -5.8,24.0 -5.8,-2.9 -14.9,-2.9\" class=\"st f-paper\"/></g><g transform=\"translate(22.0,84.0) rotate(0)\"><circle r=\"5.0\" class=\"f-ink\"/></g><g transform=\"translate(36.0,84.0) rotate(0)\"><circle r=\"5.0\" class=\"f-ink\"/></g><g transform=\"translate(50.0,84.0) rotate(0)\"><circle r=\"5.0\" class=\"f-ink\"/></g><g transform=\"translate(64.0,84.0) rotate(0)\"><circle r=\"5.0\" class=\"f-ink\"/></g><g transform=\"translate(78.0,84.0) rotate(0)\"><circle r=\"5.0\" class=\"f-ink\"/></g></svg>"
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,38.0) rotate(0)\"><polygon points=\"0.0,-24.0 14.9,-2.9 5.8,-2.9 5.8,24.0 -5.8,24.0 -5.8,-2.9 -14.9,-2.9\" class=\"st f-paper\"/></g><g transform=\"translate(22.0,84.0) rotate(0)\"><circle r=\"5.0\" class=\"f-ink\"/></g><g transform=\"translate(36.0,84.0) rotate(0)\"><circle r=\"5.0\" class=\"f-ink\"/></g><g transform=\"translate(50.0,84.0) rotate(0)\"><circle r=\"5.0\" class=\"f-ink\"/></g><g transform=\"translate(64.0,84.0) rotate(0)\"><circle r=\"5.0\" class=\"f-ink\"/></g><g transform=\"translate(78.0,84.0) rotate(0)\"><circle r=\"5.0\" class=\"f-ink\"/></g></svg>"
+   }
+  ],
+  "answer": 1,
+  "hint": "בדקו לאן פונה החץ וכמה נקודות יש מתחתיו.",
+  "explain": "החץ מסתובב רבע סיבוב בכיוון השעון, ונוספת נקודה אחת. חץ שפונה למטה עם 4 נקודות הופך לחץ שפונה שמאלה עם 5 נקודות."
+ },
+ {
+  "id": "F09",
+  "domain": "figural",
+  "subtype": "מטריצה",
+  "difficulty": 3,
+  "stem": "איזו צורה חסרה בלוח?",
+  "pair": null,
+  "series": null,
+  "figure": {
+   "kind": "matrix",
+   "cells": [
+    "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,50.0) rotate(0)\"><circle r=\"30.0\" class=\"st f-paper\"/></g></svg>",
+    "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,50.0) rotate(0)\"><rect x=\"-25.8\" y=\"-25.8\" width=\"51.6\" height=\"51.6\" class=\"st f-paper\"/></g></svg>",
+    "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,53.0) rotate(0)\"><polygon points=\"0.0,-30.0 27.0,21.6 -27.0,21.6\" class=\"st f-paper\"/></g></svg>",
+    "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,50.0) rotate(0)\"><rect x=\"-25.8\" y=\"-25.8\" width=\"51.6\" height=\"51.6\" class=\"st f-mid\"/></g></svg>",
+    "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,53.0) rotate(0)\"><polygon points=\"0.0,-30.0 27.0,21.6 -27.0,21.6\" class=\"st f-mid\"/></g></svg>",
+    "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,50.0) rotate(0)\"><circle r=\"30.0\" class=\"st f-mid\"/></g></svg>",
+    "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,53.0) rotate(0)\"><polygon points=\"0.0,-30.0 27.0,21.6 -27.0,21.6\" class=\"st f-ink\"/></g></svg>",
+    "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,50.0) rotate(0)\"><circle r=\"30.0\" class=\"st f-ink\"/></g></svg>"
+   ]
+  },
+  "options": [
+   {
+    "svg": "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,53.0) rotate(0)\"><polygon points=\"0.0,-30.0 27.0,21.6 -27.0,21.6\" class=\"st f-ink\"/></g></svg>"
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,50.0) rotate(0)\"><circle r=\"30.0\" class=\"st f-ink\"/></g></svg>"
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,50.0) rotate(0)\"><rect x=\"-25.8\" y=\"-25.8\" width=\"51.6\" height=\"51.6\" class=\"st f-mid\"/></g></svg>"
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,50.0) rotate(0)\"><rect x=\"-25.8\" y=\"-25.8\" width=\"51.6\" height=\"51.6\" class=\"st f-ink\"/></g></svg>"
+   }
+  ],
+  "answer": 3,
+  "hint": "אילו צורות מופיעות בכל שורה? ובאיזה צבע צבועה כל שורה?",
+  "explain": "בכל שורה מופיעות שלוש הצורות: עיגול, ריבוע ומשולש, וכל שורה צבועה בצבע אחד. בשורה התחתונה, השחורה, חסר ריבוע."
+ },
+ {
+  "id": "F10",
+  "domain": "figural",
+  "subtype": "מטריצה",
+  "difficulty": 4,
+  "stem": "איזו צורה חסרה בלוח?",
+  "pair": null,
+  "series": null,
+  "figure": {
+   "kind": "matrix",
+   "cells": [
+    "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,50.0) rotate(0)\"><circle r=\"22.0\" class=\"st f-paper\"/></g></svg>",
+    "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(30.0,50.0) rotate(0)\"><circle r=\"17.0\" class=\"st f-mid\"/></g><g transform=\"translate(70.0,50.0) rotate(0)\"><circle r=\"17.0\" class=\"st f-mid\"/></g></svg>",
+    "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,28.0) rotate(0)\"><circle r=\"16.0\" class=\"st f-ink\"/></g><g transform=\"translate(28.0,68.0) rotate(0)\"><circle r=\"16.0\" class=\"st f-ink\"/></g><g transform=\"translate(72.0,68.0) rotate(0)\"><circle r=\"16.0\" class=\"st f-ink\"/></g></svg>",
+    "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,50.0) rotate(0)\"><polygon points=\"0.0,-22.0 15.8,0.0 0.0,22.0 -15.8,0.0\" class=\"st f-mid\"/></g></svg>",
+    "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(30.0,50.0) rotate(0)\"><polygon points=\"0.0,-17.0 12.2,0.0 0.0,17.0 -12.2,0.0\" class=\"st f-ink\"/></g><g transform=\"translate(70.0,50.0) rotate(0)\"><polygon points=\"0.0,-17.0 12.2,0.0 0.0,17.0 -12.2,0.0\" class=\"st f-ink\"/></g></svg>",
+    "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,28.0) rotate(0)\"><polygon points=\"0.0,-16.0 11.5,0.0 0.0,16.0 -11.5,0.0\" class=\"st f-paper\"/></g><g transform=\"translate(28.0,68.0) rotate(0)\"><polygon points=\"0.0,-16.0 11.5,0.0 0.0,16.0 -11.5,0.0\" class=\"st f-paper\"/></g><g transform=\"translate(72.0,68.0) rotate(0)\"><polygon points=\"0.0,-16.0 11.5,0.0 0.0,16.0 -11.5,0.0\" class=\"st f-paper\"/></g></svg>",
+    "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,50.0) rotate(0)\"><polygon points=\"0.0,-22.0 5.4,-7.5 20.9,-6.8 8.8,2.9 12.9,17.8 0.0,9.2 -12.9,17.8 -8.8,2.9 -20.9,-6.8 -5.4,-7.5\" class=\"st f-ink\"/></g></svg>",
+    "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(30.0,50.0) rotate(0)\"><polygon points=\"0.0,-17.0 4.2,-5.8 16.2,-5.3 6.8,2.2 10.0,13.8 0.0,7.1 -10.0,13.8 -6.8,2.2 -16.2,-5.3 -4.2,-5.8\" class=\"st f-paper\"/></g><g transform=\"translate(70.0,50.0) rotate(0)\"><polygon points=\"0.0,-17.0 4.2,-5.8 16.2,-5.3 6.8,2.2 10.0,13.8 0.0,7.1 -10.0,13.8 -6.8,2.2 -16.2,-5.3 -4.2,-5.8\" class=\"st f-paper\"/></g></svg>"
+   ]
+  },
+  "options": [
+   {
+    "svg": "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,28.0) rotate(0)\"><polygon points=\"0.0,-16.0 11.5,0.0 0.0,16.0 -11.5,0.0\" class=\"st f-mid\"/></g><g transform=\"translate(28.0,68.0) rotate(0)\"><polygon points=\"0.0,-16.0 11.5,0.0 0.0,16.0 -11.5,0.0\" class=\"st f-mid\"/></g><g transform=\"translate(72.0,68.0) rotate(0)\"><polygon points=\"0.0,-16.0 11.5,0.0 0.0,16.0 -11.5,0.0\" class=\"st f-mid\"/></g></svg>"
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,28.0) rotate(0)\"><polygon points=\"0.0,-16.0 3.9,-5.4 15.2,-4.9 6.4,2.1 9.4,12.9 0.0,6.7 -9.4,12.9 -6.4,2.1 -15.2,-4.9 -3.9,-5.4\" class=\"st f-mid\"/></g><g transform=\"translate(28.0,68.0) rotate(0)\"><polygon points=\"0.0,-16.0 3.9,-5.4 15.2,-4.9 6.4,2.1 9.4,12.9 0.0,6.7 -9.4,12.9 -6.4,2.1 -15.2,-4.9 -3.9,-5.4\" class=\"st f-mid\"/></g><g transform=\"translate(72.0,68.0) rotate(0)\"><polygon points=\"0.0,-16.0 3.9,-5.4 15.2,-4.9 6.4,2.1 9.4,12.9 0.0,6.7 -9.4,12.9 -6.4,2.1 -15.2,-4.9 -3.9,-5.4\" class=\"st f-mid\"/></g></svg>"
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(30.0,50.0) rotate(0)\"><polygon points=\"0.0,-17.0 4.2,-5.8 16.2,-5.3 6.8,2.2 10.0,13.8 0.0,7.1 -10.0,13.8 -6.8,2.2 -16.2,-5.3 -4.2,-5.8\" class=\"st f-mid\"/></g><g transform=\"translate(70.0,50.0) rotate(0)\"><polygon points=\"0.0,-17.0 4.2,-5.8 16.2,-5.3 6.8,2.2 10.0,13.8 0.0,7.1 -10.0,13.8 -6.8,2.2 -16.2,-5.3 -4.2,-5.8\" class=\"st f-mid\"/></g></svg>"
+   },
+   {
+    "svg": "<svg viewBox=\"0 0 100 100\" class=\"fig\" role=\"img\"><g transform=\"translate(50.0,28.0) rotate(0)\"><polygon points=\"0.0,-16.0 3.9,-5.4 15.2,-4.9 6.4,2.1 9.4,12.9 0.0,6.7 -9.4,12.9 -6.4,2.1 -15.2,-4.9 -3.9,-5.4\" class=\"st f-ink\"/></g><g transform=\"translate(28.0,68.0) rotate(0)\"><polygon points=\"0.0,-16.0 3.9,-5.4 15.2,-4.9 6.4,2.1 9.4,12.9 0.0,6.7 -9.4,12.9 -6.4,2.1 -15.2,-4.9 -3.9,-5.4\" class=\"st f-ink\"/></g><g transform=\"translate(72.0,68.0) rotate(0)\"><polygon points=\"0.0,-16.0 3.9,-5.4 15.2,-4.9 6.4,2.1 9.4,12.9 0.0,6.7 -9.4,12.9 -6.4,2.1 -15.2,-4.9 -3.9,-5.4\" class=\"st f-ink\"/></g></svg>"
+   }
+  ],
+  "answer": 1,
+  "hint": "יש כאן שלושה חוקים: לצורה, למספר הצורות ולצבע.",
+  "explain": "בכל שורה אותה צורה, ובכל עמודה אותו מספר צורות. בכל שורה מופיע כל צבע פעם אחת: לבן, אפור ושחור. בשורה התחתונה חסרים שלושה כוכבים אפורים."
+ }
+]

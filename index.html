@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>אימון למבחן המחוננים</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Karantina:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* Plan: the test's own vocabulary as identity. Circle, square, triangle in three flat colours on pale blue paper; tall condensed Hebrew poster type; one screen at a time. Single light theme by choice, so the figures always read as ink on paper. */
+:root{color-scheme:light;--bg:#e9effb;--card:#fff;--ink:#16213e;--muted:#56648a;--line:#d3dcf1;--verbal:#ff6b4a;--quant:#2f6df6;--figural:#ffc21a;--good:#0f9a63;--good-soft:#dbf5e9;--bad:#e03e45;--bad-soft:#fde7e8;--fig-paper:#fff;--fig-mid:#a9b3c9;--display:"Karantina","Assistant",system-ui,"Arial Hebrew",Arial,sans-serif;--body:"Assistant",system-ui,"Arial Hebrew",Arial,sans-serif;--cell:clamp(56px,15.5vw,96px)}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.5 var(--body);-webkit-text-size-adjust:100%}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-family:var(--display);font-weight:700;line-height:.95;text-wrap:balance}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:4px solid var(--quant);outline-offset:3px}
+[hidden]{display:none!important}
+.view{min-height:100%;max-width:860px;margin:0 auto;padding:18px 16px 40px;display:flex;flex-direction:column;gap:18px}
+.btn{border:0;border-radius:16px;padding:12px 26px;background:var(--ink);color:#fff;font-weight:800;font-size:1.1rem}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--line)}
+.btn:disabled{opacity:.45;cursor:default}
+.star{width:1em;height:1em;vertical-align:-.12em;fill:var(--figural);stroke:var(--ink);stroke-width:1.6;stroke-linejoin:round}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<!-- ======================================================= HOME -->
+<style>
+.brand{display:flex;align-items:center;gap:12px}
+.brand svg{width:74px;height:30px;flex:0 0 auto}
+.brand b{font:700 2rem/1 var(--display);letter-spacing:.01em}
+.total{margin-inline-start:auto;display:inline-flex;align-items:center;gap:6px;padding:6px 14px;border-radius:999px;background:var(--card);font-weight:800;font-variant-numeric:tabular-nums}
+.hero{position:relative;padding:8px 0 2px}
+.hero h1{font-size:clamp(3.4rem,13vw,6.2rem);letter-spacing:-.005em}
+.hero h1 span{display:inline-block;padding:0 .12em;background:var(--figural);border-radius:.12em;transform:rotate(-2deg)}
+.hero p{margin-top:10px;max-width:40ch;color:var(--muted);font-size:1.12rem}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.tile{position:relative;overflow:hidden;display:flex;flex-direction:column;gap:6px;min-height:310px;padding:18px 18px 16px;border:0;border-radius:26px;text-align:start;color:var(--ink);transition:transform .15s}
+.tile:hover{transform:translateY(-4px) rotate(-.6deg)}
+.tile[data-mode="verbal"]{background:var(--verbal)}
+.tile[data-mode="quant"]{background:var(--quant);color:#fff}
+.tile[data-mode="figural"]{background:var(--figural)}
+.tile .shape{position:absolute;inset-inline-end:-26px;top:-26px;width:120px;height:120px}
+.tile .shape *{fill:none;stroke:currentColor;stroke-width:7;stroke-linejoin:round}
+.tile h2{position:relative;margin-top:auto;font-size:3.6rem}
+.tile .sub{position:relative;font-weight:600;font-size:1rem;line-height:1.3}
+.tile .bar{position:relative;height:10px;border-radius:99px;background:rgba(22,33,62,.18);overflow:hidden;margin-top:6px}
+.tile[data-mode="quant"] .bar{background:rgba(255,255,255,.28)}
+.tile .bar i{display:block;height:100%;width:0;background:currentColor;border-radius:99px;transition:width .5s}
+.tile .cnt{position:relative;font-weight:700;font-size:.95rem;font-variant-numeric:tabular-nums}
+.mixed{display:flex;align-items:center;gap:16px;padding:16px 20px;border:0;border-radius:22px;background:var(--ink);color:#fff;text-align:start}
+.mixed svg{width:88px;height:36px;flex:0 0 auto}
+.mixed b{font:700 2.1rem/1 var(--display)}
+.mixed span{display:block;color:#c9d3ee;font-size:1rem}
+.mixed .go{margin-inline-start:auto;font:700 1.9rem/1 var(--display)}
+.foot{margin-top:auto;display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;color:var(--muted);font-size:.95rem}
+.hold{position:relative;overflow:hidden;border:0;border-radius:999px;padding:8px 18px;background:var(--card);color:var(--ink);font-weight:700;box-shadow:inset 0 0 0 2px var(--line);user-select:none;-webkit-user-select:none;touch-action:none}
+.hold::before{content:"";position:absolute;inset:0;background:var(--figural);transform:scaleX(0);transform-origin:right;transition:transform .15s}
+.hold.on::before{transform:scaleX(1);transition:transform 1.4s linear}
+.hold span{position:relative}
+@media (max-width:640px){.tiles{grid-template-columns:1fr}.tile{min-height:0}.tile h2{font-size:3rem}.tile .shape{width:90px;height:90px;top:-24px;inset-inline-end:-24px}}
+</style>
+<main class="view" id="v-home">
+  <header class="brand">
+    <svg viewBox="0 0 74 30" aria-hidden="true"><circle cx="15" cy="15" r="12" fill="#ff6b4a"/><rect x="31" y="3" width="24" height="24" rx="2" fill="#2f6df6" transform="translate(-1 0)"/><path d="M62 3 74 27H50Z" fill="#ffc21a" transform="translate(-1 0)"/></svg>
+    <b>חושבים</b>
+    <span class="total" aria-label="כוכבים שנאספו"><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 6 6.5.9-4.7 4.6 1.1 6.5L12 17.5 6.2 20.6l1.1-6.5L2.6 9.5l6.5-.9z"/></svg><span id="star-total">0</span></span>
+  </header>
+  <section class="hero">
+    <h1>מה <span>מתרגלים</span> היום?</h1>
+    <p>בוחרים תחום ועונים על 10 שאלות. אחרי כל תשובה רואים מיד אם היא נכונה, ויש רמז למי שצריך.</p>
+  </section>
+  <section class="tiles" aria-label="בחירת תחום">
+    <button type="button" class="tile" data-mode="verbal">
+      <svg class="shape" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="40"/></svg>
+      <h2>מילים</h2><p class="sub">אנלוגיות, השלמת משפטים ואוצר מילים</p>
+      <div class="bar"><i></i></div><p class="cnt">עוד לא התחלנו</p>
+    </button>
+    <button type="button" class="tile" data-mode="quant">
+      <svg class="shape" viewBox="0 0 100 100" aria-hidden="true"><rect x="12" y="12" width="76" height="76"/></svg>
+      <h2>מספרים</h2><p class="sub">בעיות מילוליות, סדרות ומספר חסר</p>
+      <div class="bar"><i></i></div><p class="cnt">עוד לא התחלנו</p>
+    </button>
+    <button type="button" class="tile" data-mode="figural">
+      <svg class="shape" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 10 92 86H8Z"/></svg>
+      <h2>צורות</h2><p class="sub">סדרות, אנלוגיות ומטריצות של צורות</p>
+      <div class="bar"><i></i></div><p class="cnt">עוד לא התחלנו</p>
+    </button>
+  </section>
+  <button type="button" class="mixed" data-mode="mixed">
+    <svg viewBox="0 0 74 30" aria-hidden="true"><circle cx="15" cy="15" r="12" fill="#ff6b4a"/><rect x="30" y="3" width="24" height="24" rx="2" fill="#2f6df6"/><path d="M61 3 73 27H49Z" fill="#ffc21a"/></svg>
+    <div><b>תרגול מעורב</b><span>10 שאלות מכל התחומים, כמו במבחן</span></div>
+    <span class="go" aria-hidden="true">&#8592;</span>
+  </button>
+  <footer class="foot">
+    <button type="button" class="hold" id="parent-gate"><span>אזור הורים</span></button>
+    <span>להורים: לחיצה ארוכה על הכפתור פותחת את הדוח.</span>
+    <span id="sync-note" style="margin-inline-start:auto"></span>
+  </footer>
+</main>
+
+<!-- ======================================================= QUIZ -->
+<style>
+.qtop{display:flex;align-items:center;gap:12px}
+.dots{display:flex;gap:6px;flex:1;min-width:0}
+.dots i{flex:1;height:12px;border-radius:99px;background:var(--card);box-shadow:inset 0 0 0 2px var(--line)}
+.dots i.cur{box-shadow:inset 0 0 0 3px var(--ink)}
+.dots i.ok{background:var(--good);box-shadow:none}
+.dots i.half{background:var(--figural);box-shadow:none}
+.dots i.no{background:var(--bad);box-shadow:none}
+.qcard{background:var(--card);border-radius:26px;padding:22px 22px 20px;display:flex;flex-direction:column;gap:14px;border-top:10px solid var(--tone,var(--ink))}
+.qmeta{display:flex;align-items:center;gap:10px;color:var(--muted);font-weight:700;font-size:.95rem}
+.qmeta b{font:700 1.7rem/1 var(--display);color:var(--ink)}
+.stem{font-size:1.28rem;font-weight:600;max-width:60ch;line-height:1.45}
+.sentence{font-size:1.4rem;font-weight:700;line-height:1.7;max-width:56ch}
+.series{font-size:1.9rem;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:.04em;text-align:right}
+.pairs{display:flex;flex-direction:column;gap:2px;font-size:1.6rem;font-weight:800}
+bdi{white-space:nowrap}
+.figrow{display:flex;gap:10px;align-items:center;overflow-x:auto;padding:3px;width:fit-content;max-width:100%;margin-left:auto}
+.cell{flex:0 0 auto;width:var(--cell);height:var(--cell);border:2.5px solid var(--ink);border-radius:10px;background:var(--fig-paper);display:grid;place-items:center}
+.cell.ask{border-style:dashed;border-color:var(--quant);color:var(--quant);font:700 2.6rem/1 var(--display)}
+.fig{width:100%;height:100%;display:block}
+.pairbox{display:flex;align-items:center;gap:6px;padding:6px;border-radius:14px;background:var(--bg)}
+.pairbox+.pairbox{margin-left:10px}
+.to{font-size:1.5rem;color:var(--muted)}
+.matrix{display:grid;grid-template-columns:repeat(3,var(--cell));gap:6px;width:fit-content;margin-left:auto}
+.nums{gap:14px}
+.numbox{flex:0 0 auto;width:calc(var(--cell)*1.5)}
+.st{stroke:var(--ink);stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.f-ink{fill:var(--ink)}.f-paper{fill:var(--fig-paper)}.f-mid{fill:var(--fig-mid)}
+.num{fill:var(--ink);font-family:var(--body);font-weight:800}
+.qm{fill:var(--quant);font-family:var(--display);font-weight:700}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.opts.figopts{grid-template-columns:repeat(4,minmax(0,1fr))}
+.opt{position:relative;display:flex;align-items:center;gap:12px;min-width:0;min-height:62px;padding:10px 14px;border:3px solid var(--line);border-radius:18px;background:var(--card);text-align:start;font-weight:700;font-size:1.15rem;transition:transform .12s,border-color .12s}
+.opt:not(:disabled):hover{border-color:var(--ink);transform:translateY(-2px)}
+.opt:disabled{cursor:default;color:var(--ink)}
+.figopts .opt{flex-direction:column;gap:6px;padding:10px 6px}
+.figopts .opt .fig{width:min(100%,92px);height:auto;aspect-ratio:1}
+.ol{flex:0 0 auto;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--bg);font:700 1.4rem/1 var(--display)}
+.ot{overflow-wrap:anywhere}
+.opt.ok{border-color:var(--good);background:var(--good-soft);animation:pop .45s}
+.opt.ok .ol{background:var(--good);color:#fff}
+.opt.no{border-color:var(--bad);background:var(--bad-soft);animation:shake .35s}
+.opt.no .ol{background:var(--bad);color:#fff}
+@keyframes pop{40%{transform:scale(1.06)}}
+@keyframes shake{25%{transform:translateX(6px)}60%{transform:translateX(-5px)}}
+.fb{border-radius:18px;padding:14px 18px;display:flex;flex-direction:column;gap:4px;background:var(--bg)}
+.fb h3{font-size:2rem}
+.fb.good{background:var(--good-soft)}.fb.good h3{color:var(--good)}
+.fb.bad{background:var(--bad-soft)}.fb.bad h3{color:var(--bad)}
+.fb.hint{background:#fff4cf}
+.fb p{max-width:62ch}
+.qact{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.qact .next{margin-inline-start:auto}
+@media (max-width:560px){.opts{grid-template-columns:1fr}.opts.figopts{grid-template-columns:repeat(2,minmax(0,1fr))}.qcard{padding:18px 16px}}
+</style>
+<main class="view" id="v-quiz" hidden>
+  <div class="qtop">
+    <button type="button" class="btn ghost" id="quit" style="padding:8px 16px;font-size:1rem">יציאה</button>
+    <div class="dots" id="dots" role="img" aria-label="התקדמות"></div>
+    <span class="total"><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 6 6.5.9-4.7 4.6 1.1 6.5L12 17.5 6.2 20.6l1.1-6.5L2.6 9.5l6.5-.9z"/></svg><span id="star-run">0</span></span>
+  </div>
+  <article class="qcard" id="qcard" aria-live="polite"></article>
+</main>
+
+<!-- ======================================================= SUMMARY -->
+<style>
+.done{align-items:flex-start}
+.done h1{font-size:clamp(3.2rem,12vw,5.4rem)}
+.score{display:flex;flex-wrap:wrap;gap:12px}
+.score div{background:var(--card);border-radius:20px;padding:14px 20px;min-width:150px}
+.score b{display:block;font:700 3.2rem/1 var(--display);font-variant-numeric:tabular-nums}
+.score span{color:var(--muted);font-weight:600}
+.again{background:var(--card);border-radius:20px;padding:16px 20px;width:100%}
+.again h2{font-size:1.9rem;margin-bottom:6px}
+.again ul{margin:0;padding-inline-start:1.2em;display:flex;flex-direction:column;gap:4px}
+</style>
+<main class="view done" id="v-done" hidden>
+  <header class="brand"><svg viewBox="0 0 74 30" aria-hidden="true"><circle cx="15" cy="15" r="12" fill="#ff6b4a"/><rect x="30" y="3" width="24" height="24" rx="2" fill="#2f6df6"/><path d="M61 3 73 27H49Z" fill="#ffc21a"/></svg><b>חושבים</b></header>
+  <h1 id="done-title">סיימנו!</h1>
+  <div class="score" id="done-score"></div>
+  <section class="again" id="done-again" hidden><h2>שאלות לחזור אליהן</h2><ul id="done-list"></ul></section>
+  <div class="qact"><button type="button" class="btn" id="done-home">חזרה למסך הראשי</button><button type="button" class="btn ghost" id="done-more">עוד תרגול באותו תחום</button></div>
+</main>
+
+<!-- ======================================================= PARENT REPORT -->
+<style>
+#v-parent{gap:22px}
+.rhead{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}
+.rhead h1{font-size:3.2rem}
+.rhead .btn{margin-inline-start:auto}
+.rnote{color:var(--muted);max-width:66ch}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.kpi{background:var(--card);border-radius:18px;padding:14px 16px}
+.kpi b{display:block;font:700 2.8rem/1 var(--display);font-variant-numeric:tabular-nums}
+.kpi span{color:var(--muted);font-weight:600;font-size:.95rem}
+.rsec{display:flex;flex-direction:column;gap:10px}
+.rsec h2{font-size:2.1rem}
+.doms{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.dom{background:var(--card);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:8px;border-top:8px solid var(--tone)}
+.dom h3{font-size:2rem}
+.meter{height:12px;border-radius:99px;background:var(--bg);overflow:hidden}
+.meter i{display:block;height:100%;background:var(--tone);border-radius:99px}
+.dom dl{margin:0;display:grid;grid-template-columns:1fr auto;gap:2px 10px;font-size:.98rem}
+.dom dt{color:var(--muted)}.dom dd{margin:0;font-weight:700;font-variant-numeric:tabular-nums;text-align:left}
+.tw{overflow-x:auto;background:var(--card);border-radius:18px}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.98rem}
+th,td{text-align:start;padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:middle}
+thead th{font-size:.84rem;color:var(--muted)}
+tbody tr:last-child>*{border-bottom:0}
+td.n{font-variant-numeric:tabular-nums}
+.pill{display:inline-block;padding:2px 12px;border-radius:99px;font-weight:800;font-size:.86rem;white-space:nowrap}
+.pill.strong{background:var(--good-soft);color:var(--good)}
+.pill.mid{background:#fff1c2;color:#7a5600}
+.pill.weak{background:var(--bad-soft);color:var(--bad)}
+.pill.na{background:var(--bg);color:var(--muted)}
+.list{background:var(--card);border-radius:18px;padding:14px 18px;margin:0;list-style:none;display:flex;flex-direction:column;gap:8px}
+.list li{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline}
+.list small{color:var(--muted);font-weight:600}
+.mini{--cell:44px;flex-basis:100%}.mini .figrow,.mini .matrix{margin-left:0;margin-right:0}
+.empty{background:var(--card);border-radius:18px;padding:22px;color:var(--muted)}
+.cfg{display:grid;grid-template-columns:minmax(0,1fr);gap:6px;background:var(--card);border-radius:18px;padding:16px 18px;max-width:640px}
+.cfg label{font-weight:700;font-size:.95rem;margin-top:6px}
+.cfg input{font:inherit;padding:10px 12px;border:2px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);min-width:0}
+.cfg .btn{justify-self:start;margin-top:10px}
+.danger{display:flex;flex-wrap:wrap;gap:10px;align-items:center;color:var(--muted);font-size:.95rem}
+</style>
+<main class="view" id="v-parent" hidden>
+  <header class="rhead"><h1>דוח להורה</h1><button type="button" class="btn" id="parent-back">חזרה לתרגול</button></header>
+  <p class="rnote" id="r-note"></p>
+  <div id="r-body"></div>
+  <section class="rsec conn">
+    <h2>גיליון התוצאות</h2>
+    <p class="rnote">כאן מחברים את המכשיר לגיליון Google שבו נשמרות התשובות. מדביקים את כתובת הסקריפט פעם אחת בכל מכשיר.</p>
+    <form id="cfg-form" class="cfg">
+      <label for="cfg-url">כתובת הסקריפט</label>
+      <input id="cfg-url" type="url" dir="ltr" inputmode="url" autocomplete="off" placeholder="https://script.google.com/macros/s/.../exec">
+      <label for="cfg-child">שם הילד, אם כמה ילדים מתרגלים</label>
+      <input id="cfg-child" type="text" maxlength="30" autocomplete="off">
+      <button type="submit" class="btn">שמירה ובדיקת חיבור</button>
+    </form>
+    <p class="rnote" id="cfg-status" role="status"></p>
+  </section>
+  <div class="danger"><button type="button" class="btn ghost" id="reset" style="font-size:.95rem;padding:8px 16px">איפוס הדוח</button><span id="reset-note">מתחיל את הדוח מחדש. התשובות הישנות נשארות שמורות בגיליון.</span></div>
+</main>
+
+<script>
+(function(){
+"use strict";
+var LET = ["א","ב","ג","ד"];
+var DOM = {verbal:{name:"מילים",tone:"var(--verbal)"},quant:{name:"מספרים",tone:"var(--quant)"},figural:{name:"צורות",tone:"var(--figural)"},mixed:{name:"תרגול מעורב",tone:"var(--ink)"}};
+var PRAISE = ["כל הכבוד!","מצוין!","נכון מאוד!","יפה חשבת!","בדיוק כך!"];
+var SESSION_LEN = 10, LS_KEY = "gifted-practice.v2", CFG_KEY = "gifted-practice.cfg";
+var Q = [], byId = {};
+var S = {prog:{}, sessions:{}};
+var LOG = [], OUTBOX = [], cfg = {url:"", child:""}, net = {state:"none", busy:false};
+var run = null;                     // current practice session
+var $ = function(id){ return document.getElementById(id); };
+
+/* ---------- small helpers ---------- */
+function esc(s){ return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];}); }
+var MATH = /[(]?\d[\d\s+−×:=()]*[\d)]/g;
+function txt(s){ return esc(s).replace(MATH,function(t){ return /[+−×:=]/.test(t) ? '<bdi dir="ltr">'+t+'</bdi>' : t; }); }
+function shuffle(a){ a=a.slice(); for(var i=a.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var t=a[i];a[i]=a[j];a[j]=t; } return a; }
+function clone(o){ return JSON.parse(JSON.stringify(o)); }
+function show(id){ ["v-home","v-quiz","v-done","v-parent"].forEach(function(v){ $(v).hidden = (v!==id); }); window.scrollTo(0,0); }
+function lastOf(qid){ var p=S.prog[qid]; return p && p.hist && p.hist.length ? p.hist[p.hist.length-1] : null; }
+
+/* ---------- storage: every answer is one row. Rows live in this browser and, when a results sheet is connected, in that sheet ---------- */
+function loadLocal(){
+  try{ var j=JSON.parse(localStorage.getItem(LS_KEY)||"null"); if(j){ LOG=j.log||[]; OUTBOX=j.outbox||[]; } }catch(e){}
+  try{ var c=JSON.parse(localStorage.getItem(CFG_KEY)||"null"); if(c){ cfg.url=c.url||""; cfg.child=c.child||""; } }catch(e){}
+}
+function saveLocal(){ try{ localStorage.setItem(LS_KEY, JSON.stringify({log:LOG,outbox:OUTBOX})); }catch(e){} }
+function saveCfg(){ try{ localStorage.setItem(CFG_KEY, JSON.stringify(cfg)); }catch(e){} }
+function derive(){                       // rebuild per-question history and practice sessions from the rows
+  var me=cfg.child||"", resetAt=0, prog={}, ses={};
+  LOG.forEach(function(r){ if(r.qid==="__reset__" && (r.child||"")===me && r.ts>resetAt) resetAt=r.ts; });
+  LOG.slice().sort(function(a,b){return a.ts-b.ts;}).forEach(function(r){
+    if((r.child||"")!==me || r.qid==="__reset__" || r.ts<=resetAt) return;
+    var p=prog[r.qid]||(prog[r.qid]={n:0,first:0,hist:[]}); p.n++; if(r.ok) p.first++; p.hist.push(r); if(p.hist.length>10) p.hist.shift();
+    var s=ses[r.s]||(ses[r.s]={ts:r.ts,end:r.ts,mode:r.mode,n:0,ok:0,stars:0}); s.n++; if(r.ok){ s.ok++; s.stars+=2; } else if(r.solved) s.stars+=1;
+    if(r.ts>s.end) s.end=r.ts;
+  });
+  Object.keys(ses).forEach(function(k){ ses[k].ms=ses[k].end-ses[k].ts; });
+  S.prog=prog; S.sessions=ses;
+}
+function validUrl(u){ return /^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec$/.test(u) || /^http:\/\/localhost(:\d+)?\//.test(u); }
+function setNet(state){
+  net.state=state;
+  var t = !cfg.url ? "ההתקדמות נשמרת במכשיר הזה בלבד." : state==="ok" ? (OUTBOX.length ? "שולח תשובות לגיליון התוצאות..." : "ההתקדמות נשמרת בגיליון התוצאות.")
+        : state==="wait" ? "מתחבר לגיליון התוצאות..." : "אין כרגע חיבור לגיליון. התשובות נשמרות במכשיר ויישלחו בהמשך.";
+  $("sync-note").textContent=t;
+  var c=$("cfg-status"); if(c && !$("v-parent").hidden) connStatus();
+}
+function fromSheet(a){ var b=function(v){ return v===true || v==="TRUE" || v==="true"; };
+  return {id:String(a[0]), ts:+a[1]||0, child:String(a[3]||""), s:String(a[4]), mode:String(a[5]), qid:String(a[6]), domain:String(a[7]), subtype:String(a[8]), d:+a[9]||0, ok:b(a[10]), solved:b(a[11]), tries:+a[12]||0, hint:b(a[13]), ms:+a[14]||0}; }
+function pull(){                         // read every row from the sheet and add the ones this device has not seen
+  if(!cfg.url) { setNet("none"); return Promise.resolve(false); }
+  setNet("wait");
+  return fetch(cfg.url,{method:"GET",redirect:"follow"}).then(function(r){ return r.json(); }).then(function(j){
+    if(!j || !j.ok || !Array.isArray(j.rows)) throw new Error("bad answer");
+    var have={}; LOG.forEach(function(r){ have[r.id]=1; });
+    var remote={}; j.rows.forEach(function(a){ if(!a || !a[0]) return; remote[a[0]]=1; if(!have[a[0]]){ LOG.push(fromSheet(a)); have[a[0]]=1; } });
+    LOG.forEach(function(r){ if(!remote[r.id] && OUTBOX.indexOf(r.id)<0) OUTBOX.push(r.id); });   // rows the sheet is missing
+    net.count=j.rows.length; saveLocal(); derive(); setNet("ok"); renderHome(); if(!$("v-parent").hidden) renderReport();
+    return flush().then(function(){ return true; });
+  }).catch(function(){ setNet("down"); return false; });
+}
+function flush(){                        // send the rows that are still waiting, one request at a time
+  if(!cfg.url || net.busy || !OUTBOX.length) return Promise.resolve();
+  net.busy=true; var ids=OUTBOX.slice(0,200), want={}; ids.forEach(function(i){ want[i]=1; });
+  var rows=LOG.filter(function(r){ return want[r.id]; });
+  return fetch(cfg.url,{method:"POST",redirect:"follow",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify({rows:rows})})
+    .then(function(r){ return r.json(); }).then(function(j){
+      net.busy=false; if(!j || !j.ok) throw new Error("refused");
+      OUTBOX=OUTBOX.filter(function(i){ return !want[i]; }); net.count=(net.count||0)+(j.added||0); saveLocal(); setNet("ok");
+      if(OUTBOX.length) return flush();
+    }).catch(function(){ net.busy=false; setNet("down"); });
+}
+function addRow(r){ LOG.push(r); OUTBOX.push(r.id); saveLocal(); derive(); flush(); }
+function initStore(){ loadLocal(); derive(); pull(); }
+
+/* ---------- home ---------- */
+function totalStars(){ var t=0; Object.keys(S.sessions).forEach(function(k){ t += S.sessions[k].stars||0; }); return t; }
+function renderHome(){
+  $("star-total").textContent = totalStars();
+  ["verbal","quant","figural"].forEach(function(d){
+    var qs = Q.filter(function(q){return q.domain===d;}), okc=0, seen=0;
+    qs.forEach(function(q){ var l=lastOf(q.id); if(l){ seen++; if(l.ok) okc++; } });
+    var tile = document.querySelector('.tile[data-mode="'+d+'"]');
+    tile.querySelector(".bar i").style.width = (qs.length ? Math.round(100*okc/qs.length) : 0)+"%";
+    tile.querySelector(".cnt").textContent = seen ? (okc+" מתוך "+qs.length+" נכונות") : "עוד לא התחלנו";
+  });
+}
+
+/* ---------- choosing questions ---------- */
+function pick(mode){
+  var pool = Q.filter(function(q){ return mode==="mixed" || q.domain===mode; });
+  var rank = function(q){ var l=lastOf(q.id); return !l ? 1 : (l.ok ? 2 : 0); };   // missed last time, then new, then known
+  var sorted = shuffle(pool).sort(function(a,b){ return rank(a)-rank(b); });
+  var chosen;
+  if(mode==="mixed"){                                  // take turns between the three domains
+    var by={verbal:[],quant:[],figural:[]}; sorted.forEach(function(q){ by[q.domain].push(q); });
+    chosen=[]; var keys=shuffle(Object.keys(by));
+    while(chosen.length<SESSION_LEN && keys.some(function(k){return by[k].length;})){
+      keys.forEach(function(k){ if(chosen.length<SESSION_LEN && by[k].length) chosen.push(by[k].shift()); });
+    }
+  } else chosen = sorted.slice(0,SESSION_LEN);
+  return chosen.sort(function(a,b){ return a.difficulty-b.difficulty; }).map(function(q){return q.id;});
+}
+function start(mode){
+  run = {id:"s"+Date.now().toString(36), mode:mode, ids:pick(mode), i:0, res:[], stars:0, t0:Date.now()};
+  show("v-quiz"); renderQuestion();
+}
+
+/* ---------- question screen ---------- */
+function figure(q){
+  var f=q.figure; if(!f) return "";
+  var box=function(s){ return '<div class="cell">'+s+'</div>'; };
+  var ask='<div class="cell ask" aria-label="הצורה החסרה">?</div>', arrow='<span class="to" aria-hidden="true">&#8594;</span>', c=f.cells;
+  if(f.kind==="series") return '<div class="figrow" dir="ltr">'+c.map(box).join("")+ask+'</div>';
+  if(f.kind==="analogy") return '<div class="figrow" dir="ltr"><div class="pairbox">'+box(c[0])+arrow+box(c[1])+'</div><div class="pairbox">'+box(c[2])+arrow+ask+'</div></div>';
+  if(f.kind==="matrix") return '<div class="matrix" dir="ltr">'+c.map(box).join("")+ask+'</div>';
+  if(f.kind==="numfig") return '<div class="figrow nums" dir="ltr">'+c.map(function(x){return '<div class="numbox">'+x+'</div>';}).join("")+'</div>';
+  return "";
+}
+function renderDots(){
+  var h=""; for(var k=0;k<run.ids.length;k++){ var r=run.res[k]; h+='<i class="'+(r ? (r.ok?"ok":(r.solved?"half":"no")) : (k===run.i?"cur":""))+'"></i>'; }
+  $("dots").innerHTML=h; $("star-run").textContent=run.stars;
+}
+function renderQuestion(){
+  var q=byId[run.ids[run.i]]; if(!q){ finish(); return; }
+  run.cur={order:shuffle([0,1,2,3]), tries:0, hint:false, t:Date.now(), ms:0, wrong:{}, done:false};
+  renderDots();
+  var isFig = !!q.options[0].svg, h='';
+  h+='<div class="qmeta"><b>שאלה '+(run.i+1)+'</b><span>מתוך '+run.ids.length+'</span></div>';
+  h+='<p class="stem">'+txt(q.stem)+'</p>';
+  if(q.pair) h+='<div class="pairs">'+q.pair.map(function(p){return '<span>'+esc(p)+'</span>';}).join("")+'</div>';
+  if(q.series) h+= q.domain==="quant" ? '<p class="series" dir="ltr">'+esc(q.series)+'</p>' : '<p class="sentence">'+esc(q.series)+'</p>';
+  h+=figure(q);
+  h+='<div class="opts'+(isFig?" figopts":"")+'" id="opts">';
+  run.cur.order.forEach(function(oi,pos){
+    var o=q.options[oi];
+    h+='<button type="button" class="opt" data-i="'+oi+'"><b class="ol">'+LET[pos]+'</b>'+(isFig ? o.svg : '<span class="ot">'+esc(o.text)+'</span>')+'</button>';
+  });
+  h+='</div><div id="fb"></div><div class="qact"><button type="button" class="btn ghost" id="hint">רמז</button><button type="button" class="btn next" id="next" hidden>הלאה</button></div>';
+  var card=$("qcard"); card.style.setProperty("--tone", DOM[q.domain].tone); card.innerHTML=h; card.dataset.qid=q.id;
+}
+function feedback(cls,title,body){ $("fb").innerHTML='<div class="fb '+cls+'"><h3>'+esc(title)+'</h3><p>'+body+'</p></div>'; }
+function answer(btn){
+  var q=byId[run.ids[run.i]], c=run.cur; if(c.done || btn.disabled) return;
+  var oi=+btn.dataset.i; c.tries++; if(c.tries===1) c.ms=Date.now()-c.t;
+  if(oi===q.answer){
+    btn.classList.add("ok"); var first=(c.tries===1), gain=first?2:1; run.stars+=gain;
+    feedback("good", first ? PRAISE[Math.floor(Math.random()*PRAISE.length)] : "נכון! הצלחת בניסיון השני.", txt(q.explain));
+    close(q, first, true);
+  } else {
+    btn.classList.add("no"); btn.disabled=true; c.wrong[oi]=1;
+    if(c.tries===1){ c.hint=true; feedback("hint","עוד לא. נסו שוב עם רמז:", txt(q.hint)); $("hint").hidden=true; }
+    else {
+      var right=document.querySelector('#opts .opt[data-i="'+q.answer+'"]'); if(right) right.classList.add("ok");
+      feedback("bad","התשובה הנכונה מסומנת בירוק", txt(q.explain)); close(q,false,false);
+    }
+  }
+}
+function close(q, first, solved){
+  var c=run.cur; c.done=true;
+  document.querySelectorAll("#opts .opt").forEach(function(b){ b.disabled=true; });
+  $("hint").hidden=true; var nx=$("next"); nx.hidden=false; nx.textContent = (run.i===run.ids.length-1) ? "סיום" : "הלאה"; nx.focus();
+  var now=Date.now();
+  run.res[run.i]={id:q.id, ok:first, solved:solved};
+  addRow({id:run.id+"-"+q.id+"-"+now.toString(36), ts:now, child:cfg.child||"", s:run.id, mode:run.mode, qid:q.id, domain:q.domain, subtype:q.subtype, d:q.difficulty, ok:first, solved:solved, tries:c.tries, hint:c.hint, ms:c.ms});
+  renderDots();
+}
+function finish(){
+  if(!run) { show("v-home"); return; }
+  var n=run.res.filter(Boolean).length;
+  if(!n){ run=null; show("v-home"); renderHome(); return; }
+  var okc=run.res.filter(function(r){return r&&r.ok;}).length;
+  $("done-title").textContent = n===0 ? "נתראה בפעם הבאה" : (okc>=n*0.8 ? "עבודה מצוינת!" : okc>=n*0.5 ? "יפה מאוד!" : "סיימנו, וממשיכים להתאמן");
+  $("done-score").innerHTML='<div><b>'+okc+'/'+n+'</b><span>נכון בניסיון ראשון</span></div><div><b>'+run.stars+'</b><span>כוכבים בתרגול הזה</span></div>';
+  var miss=run.res.filter(function(r){return r&&!r.ok;});
+  $("done-again").hidden=!miss.length;
+  $("done-list").innerHTML=miss.map(function(r){ var q=byId[r.id]; return '<li>'+esc(q.subtype)+': '+esc(q.series||(q.pair?q.pair.join(" , "):q.stem))+'</li>'; }).join("");
+  $("done-more").textContent = run.mode==="mixed" ? "עוד תרגול מעורב" : "עוד תרגול באותו תחום";
+  show("v-done"); renderHome();
+}
+
+/* ---------- parent report ---------- */
+function pct(a,b){ return b ? Math.round(100*a/b) : 0; }
+function secs(ms){ return ms ? Math.round(ms/1000)+" שנ׳" : "—"; }
+function stats(list){                       // list of questions; uses the latest answer to each
+  var o={total:list.length, seen:0, ok:0, hint:0, guess:0, ms:0, byD:{}};
+  list.forEach(function(q){ var l=lastOf(q.id); if(!l) return;
+    o.seen++; if(l.ok) o.ok++; if(l.hint&&l.solved&&!l.ok) o.hint++; if(!l.ok && l.ms && l.ms<4000) o.guess++; o.ms+=l.ms||0;
+    var b=o.byD[q.difficulty]||(o.byD[q.difficulty]={n:0,ok:0}); b.n++; if(l.ok) b.ok++; });
+  return o;
+}
+function level(st){                         // highest difficulty the child handles at 70% or better, cumulatively
+  if(st.seen<4) return null; var n=0,ok=0,best=0;
+  for(var d=1; d<=5; d++){ var b=st.byD[d]; if(!b) continue; n+=b.n; ok+=b.ok; if(ok/n>=0.7) best=d; }
+  return best;
+}
+function grade(st){ if(st.seen<3) return ["na","אין מספיק נתונים"]; var p=st.ok/st.seen; return p>=0.8?["strong","חזק"]:p>=0.6?["mid","בתרגול"]:["weak","צריך חיזוק"]; }
+function renderReport(){
+  $("r-note").textContent = "הדוח מתבסס על התשובה האחרונה של הילד לכל שאלה." + (cfg.child ? " מוצגות התשובות של " + cfg.child + "." : "");
+  connStatus();
+  var all=stats(Q), sess=Object.keys(S.sessions).map(function(k){return S.sessions[k];}).sort(function(a,b){return b.ts-a.ts;});
+  if(!all.seen){ $("r-body").innerHTML='<p class="empty">עדיין אין תשובות שמורות. אחרי התרגול הראשון יופיעו כאן אחוזי ההצלחה לפי תחום וסוג שאלה, והמלצה מה לחזק.</p>'; return; }
+  var h='<div class="kpis">'
+    +'<div class="kpi"><b>'+all.seen+'/'+all.total+'</b><span>שאלות שנענו</span></div>'
+    +'<div class="kpi"><b>'+pct(all.ok,all.seen)+'%</b><span>נכון בניסיון ראשון</span></div>'
+    +'<div class="kpi"><b>'+secs(all.ms/all.seen)+'</b><span>זמן ממוצע לשאלה</span></div>'
+    +'<div class="kpi"><b>'+sess.length+'</b><span>תרגולים</span></div></div>';
+  h+='<section class="rsec" style="margin-top:22px"><h2>לפי תחום</h2><div class="doms">';
+  ["verbal","quant","figural"].forEach(function(d){
+    var st=stats(Q.filter(function(q){return q.domain===d;})), lv=level(st);
+    h+='<div class="dom" style="--tone:'+DOM[d].tone+'"><h3>'+DOM[d].name+'</h3><div class="meter"><i style="width:'+pct(st.ok,st.seen)+'%"></i></div><dl>'
+      +'<dt>נכון בניסיון ראשון</dt><dd>'+(st.seen?pct(st.ok,st.seen)+'%':'—')+'</dd>'
+      +'<dt>שאלות שנענו</dt><dd>'+st.seen+' מתוך '+st.total+'</dd>'
+      +'<dt>דרגת קושי שבשליטה</dt><dd>'+(lv===null?'אין מספיק נתונים':lv===0?'עדיין לא':lv+' מתוך 5')+'</dd>'
+      +'<dt>זמן ממוצע לשאלה</dt><dd>'+(st.seen?secs(st.ms/st.seen):'—')+'</dd>'
+      +'<dt>תשובות מהירות ושגויות</dt><dd>'+st.guess+'</dd></dl></div>';
+  });
+  h+='</div></section>';
+  var subs={}; Q.forEach(function(q){ (subs[q.domain+"|"+q.subtype]=subs[q.domain+"|"+q.subtype]||[]).push(q); });
+  var weak=[], rows="";
+  Object.keys(subs).forEach(function(k){ var d=k.split("|")[0], name=k.split("|")[1], st=stats(subs[k]), g=grade(st);
+    if(g[0]==="weak") weak.push(name);
+    rows+='<tr><td>'+DOM[d].name+'</td><th scope="row">'+esc(name)+'</th><td class="n">'+st.seen+'/'+st.total+'</td><td class="n">'+(st.seen?pct(st.ok,st.seen)+'%':'—')+'</td><td class="n">'+st.hint+'</td><td><span class="pill '+g[0]+'">'+g[1]+'</span></td></tr>'; });
+  h+='<section class="rsec" style="margin-top:22px"><h2>לפי סוג שאלה</h2><div class="tw"><table><thead><tr><th>תחום</th><th>סוג שאלה</th><th>נענו</th><th>נכון בניסיון ראשון</th><th>נפתרו רק עם רמז</th><th>מצב</th></tr></thead><tbody>'+rows+'</tbody></table></div></section>';
+  h+='<section class="rsec" style="margin-top:22px"><h2>מה כדאי לחזק</h2><ul class="list">';
+  if(weak.length) weak.forEach(function(w){ h+='<li><b>'+esc(w)+'</b><small>פחות מ-60% הצלחה בניסיון ראשון</small></li>'; });
+  else h+='<li>'+(all.seen<10 ? 'עדיין מוקדם לקבוע. כדאי להשלים לפחות תרגול אחד בכל תחום.' : 'אין כרגע סוג שאלה שדורש חיזוק מיוחד.')+'</li>';
+  if(all.guess>=3) h+='<li><b>קצב</b><small>'+all.guess+' תשובות שגויות ניתנו בפחות מ-4 שניות. כדאי לעודד קריאה של כל התשובות לפני הבחירה.</small></li>';
+  h+='</ul></section>';
+  var missed=Q.filter(function(q){ var l=lastOf(q.id); return l && !l.ok; });
+  if(missed.length){
+    h+='<section class="rsec" style="margin-top:22px"><h2>שאלות שלא נפתרו בניסיון ראשון</h2><ul class="list">';
+    missed.forEach(function(q){ var l=lastOf(q.id);
+      h+='<li><b>'+esc(q.subtype)+'</b>'+(q.figure ? '' : '<span>'+esc(q.series||(q.pair?q.pair.join(" , "):q.stem))+'</span>')+'<small>קושי '+q.difficulty+' · '+(l.solved?'נפתרה בניסיון שני':'לא נפתרה')+'</small>'+(q.figure ? '<div class="mini">'+figure(q)+'</div>' : '')+'</li>'; });
+    h+='</ul></section>';
+  }
+  if(sess.length){
+    h+='<section class="rsec" style="margin-top:22px"><h2>תרגולים אחרונים</h2><div class="tw"><table><thead><tr><th>תאריך</th><th>תחום</th><th>נכון בניסיון ראשון</th><th>משך</th></tr></thead><tbody>';
+    sess.slice(0,8).forEach(function(s){ var dt=new Date(s.ts);
+      h+='<tr><td class="n">'+dt.toLocaleDateString("he-IL")+' '+dt.toLocaleTimeString("he-IL",{hour:"2-digit",minute:"2-digit"})+'</td><td>'+DOM[s.mode].name+'</td><td class="n">'+s.ok+'/'+s.n+'</td><td class="n">'+Math.max(1,Math.round((s.ms||0)/60000))+' דק׳</td></tr>'; });
+    h+='</tbody></table></div></section>';
+  }
+  $("r-body").innerHTML=h;
+}
+function connStatus(){
+  var el=$("cfg-status"); if(!el) return;
+  if(document.activeElement!==$("cfg-url")) $("cfg-url").value=cfg.url; if(document.activeElement!==$("cfg-child")) $("cfg-child").value=cfg.child;
+  el.textContent = !cfg.url ? "המכשיר לא מחובר לגיליון. התשובות נשמרות רק כאן."
+    : net.state==="ok" ? "מחובר. בגיליון " + (net.count||0) + " שורות" + (OUTBOX.length ? ", ועוד " + OUTBOX.length + " תשובות ממתינות לשליחה." : ".")
+    : net.state==="wait" ? "בודק את החיבור..." : "לא הצלחנו להגיע לגיליון. בדקו את הכתובת ואת החיבור לאינטרנט. " + OUTBOX.length + " תשובות ממתינות במכשיר.";
+}
+function saveConn(ev){
+  ev.preventDefault();
+  var u=$("cfg-url").value.trim(), c=$("cfg-child").value.trim();
+  if(u && !validUrl(u)){ $("cfg-status").textContent="הכתובת צריכה להתחיל ב-https://script.google.com/macros/s/ ולהסתיים ב-/exec."; return; }
+  cfg.url=u; cfg.child=c; saveCfg(); derive(); renderHome(); renderReport();
+  if(u) pull().then(function(){ connStatus(); renderReport(); }); else { setNet("none"); connStatus(); }
+}
+var resetArmed=false;
+function resetAll(){
+  if(!resetArmed){ resetArmed=true; $("reset").textContent="לחיצה נוספת מאפסת את הדוח"; $("reset-note").textContent="הדוח יתחיל מחדש מהרגע הזה."; setTimeout(function(){ resetArmed=false; $("reset").textContent="איפוס הדוח"; $("reset-note").textContent="מתחיל את הדוח מחדש. התשובות הישנות נשארות שמורות בגיליון."; },5000); return; }
+  var now=Date.now();
+  addRow({id:"reset-"+now.toString(36), ts:now, child:cfg.child||"", s:"", mode:"", qid:"__reset__", domain:"", subtype:"", d:0, ok:false, solved:false, tries:0, hint:false, ms:0});
+  resetArmed=false; $("reset").textContent="איפוס הדוח"; $("reset-note").textContent="הדוח אופס. השורות הישנות נשארות בגיליון התוצאות."; renderReport(); renderHome();
+}
+
+/* ---------- wiring ---------- */
+document.addEventListener("click",function(ev){
+  var t=ev.target.closest("[data-mode]"); if(t && !$("v-home").hidden && Q.length){ start(t.dataset.mode); return; }
+  var o=ev.target.closest("#opts .opt"); if(o){ answer(o); return; }
+  var b=ev.target.closest("button"); if(!b) return;
+  if(b.id==="hint"){ var q=byId[run.ids[run.i]]; run.cur.hint=true; feedback("hint","רמז", txt(q.hint)); b.hidden=true; }
+  else if(b.id==="next"){ run.i++; if(run.i>=run.ids.length) finish(); else renderQuestion(); }
+  else if(b.id==="quit"){ finish(); }
+  else if(b.id==="done-home"){ run=null; show("v-home"); renderHome(); }
+  else if(b.id==="done-more"){ start(run ? run.mode : "mixed"); }
+  else if(b.id==="parent-back"){ show("v-home"); renderHome(); }
+  else if(b.id==="reset"){ resetAll(); }
+});
+$("cfg-form").addEventListener("submit", saveConn);
+window.addEventListener("online", function(){ if(cfg.url) pull(); });
+(function(){                                  // parents: press and hold to open the report
+  var g=$("parent-gate"), timer=null;
+  function down(){ if(timer) return; g.classList.add("on"); timer=setTimeout(function(){ up(); renderReport(); show("v-parent"); },1400); }
+  function up(){ clearTimeout(timer); timer=null; g.classList.remove("on"); }
+  g.addEventListener("pointerdown",down); g.addEventListener("pointerup",up); g.addEventListener("pointerleave",up); g.addEventListener("pointercancel",up);
+  g.addEventListener("keydown",function(e){ if((e.key==="Enter"||e.key===" ") && !e.repeat){ e.preventDefault(); down(); } });
+  g.addEventListener("keyup",up); g.addEventListener("contextmenu",function(e){ e.preventDefault(); });
+})();
+
+function boot(){
+  initStore(); renderHome();
+  fetch("questions.json").then(function(r){ return r.json(); }).then(function(list){
+    Q=list; list.forEach(function(q){ byId[q.id]=q; }); renderHome();
+  }).catch(function(){ $("sync-note").textContent="לא הצלחנו לטעון את השאלות. רעננו את הדף."; });
+}
+boot();
+})();
+</script>
+</body>
+</html>
