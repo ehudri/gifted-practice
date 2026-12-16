@@ -96,7 +96,7 @@ button{font:inherit;color:inherit;cursor:pointer}
     </button>
     <button type="button" class="tile" data-mode="figural">
       <svg class="shape" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 10 92 86H8Z"/></svg>
-      <h2>צורות</h2><p class="sub">סדרות, אנלוגיות ומטריצות של צורות</p>
+      <h2>צורות</h2><p class="sub">צורות בשורה, לוחות, שטיחים ואנלוגיות</p>
       <div class="bar"><i></i></div><p class="cnt">עוד לא התחלנו</p>
     </button>
   </section>
@@ -178,7 +178,10 @@ bdi{white-space:nowrap}
 .fb p{max-width:62ch}
 .qact{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 .qact .next{margin-inline-start:auto}
-@media (max-width:560px){.opts{grid-template-columns:1fr}.opts.figopts{grid-template-columns:repeat(2,minmax(0,1fr))}.qcard{padding:18px 16px}}
+@media (max-width:560px){.opts{grid-template-columns:1fr}.opts.figopts{grid-template-columns:repeat(2,minmax(0,1fr))}.qcard{padding:18px 16px}
+.qcard .figrow{gap:5px;--cell:min(clamp(44px,15.5vw,96px),calc((100vw - 96px)/5))}.qcard .figrow.ana{--cell:min(clamp(40px,15.5vw,96px),calc((100vw - 162px)/4))}.qcard .figrow.ana .pairbox{padding:4px;gap:3px}.qcard .figrow.ana .pairbox+.pairbox{margin-left:2px}.qcard .figrow.ana .to{font-size:1rem}
+.lens{flex:1 1 100%;flex-wrap:nowrap}.lens button{flex:1 1 0;min-width:0}}
+@media (max-width:350px){.hero h1{font-size:2.7rem}.brand{gap:6px}.brand>svg{width:48px;height:auto}.brand b{font-size:1.5rem}.total{padding:5px 10px}}
 </style>
 <main class="view" id="v-quiz" hidden>
   <div class="qtop">
@@ -441,7 +444,7 @@ function figure(q){
   var box=function(s){ return '<div class="cell">'+s+'</div>'; };
   var ask='<div class="cell ask" aria-label="הצורה החסרה">?</div>', arrow='<span class="to" aria-hidden="true">&#8594;</span>', c=f.cells;
   if(f.kind==="series") return '<div class="figrow" dir="ltr">'+c.map(box).join("")+ask+'</div>';
-  if(f.kind==="analogy") return '<div class="figrow" dir="ltr"><div class="pairbox">'+box(c[0])+arrow+box(c[1])+'</div><div class="pairbox">'+box(c[2])+arrow+ask+'</div></div>';
+  if(f.kind==="analogy") return '<div class="figrow ana" dir="ltr"><div class="pairbox">'+box(c[0])+arrow+box(c[1])+'</div><div class="pairbox">'+box(c[2])+arrow+ask+'</div></div>';
   if(f.kind==="matrix") return '<div class="matrix" dir="ltr">'+c.map(box).join("")+ask+'</div>';
   if(f.kind==="wide"){ var vb=/viewBox="0 0 (\d+) /.exec(c[0]); return '<div class="figwide" dir="ltr" style="width:min(100%,'+Math.round((vb ? +vb[1] : 340)*1.3)+'px)">'+c[0]+'</div>'; }
   if(f.kind==="numfig") return '<div class="figrow nums" dir="ltr">'+c.map(function(x){return '<div class="numbox">'+x+'</div>';}).join("")+'</div>';
@@ -664,7 +667,7 @@ window.addEventListener("online", function(){ if(cfg.url) pull(); });
 
 function boot(){
   initStore(); renderHome();
-  fetch("questions.json?v=3").then(function(r){ return r.json(); }).then(function(list){
+  fetch("questions.json?v=4").then(function(r){ return r.json(); }).then(function(list){
     Q=list; list.forEach(function(q){ byId[q.id]=q; }); renderHome();
   }).catch(function(){ $("sync-note").textContent="לא הצלחנו לטעון את השאלות. רעננו את הדף."; });
 }
