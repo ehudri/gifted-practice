@@ -57,6 +57,15 @@ button{font:inherit;color:inherit;cursor:pointer}
 .mixed b{font:700 2.1rem/1 var(--display)}
 .mixed span{display:block;color:#c9d3ee;font-size:1rem}
 .mixed .go{margin-inline-start:auto;font:700 1.9rem/1 var(--display)}
+.act{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;padding:16px 20px;border-radius:22px;background:var(--ink);color:#fff}
+.act svg{width:88px;height:36px;flex:0 0 auto}
+.act b{font:700 2.1rem/1 var(--display)}
+.act-t{flex:1 1 220px}
+.act span{display:block;color:#c9d3ee;font-size:1rem}
+.lens{display:flex;gap:8px;flex-wrap:wrap}
+.lens button{min-width:58px;padding:9px 0 7px;border:0;border-radius:14px;background:var(--figural);color:var(--ink);font:700 1.7rem/1 var(--display);transition:transform .12s}
+.lens button:hover{transform:translateY(-3px)}
+.resume{border:0;border-radius:18px;padding:14px 20px;background:var(--card);box-shadow:inset 0 0 0 3px var(--ink);color:var(--ink);font-weight:800;font-size:1.1rem;text-align:start}
 .foot{margin-top:auto;display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;color:var(--muted);font-size:.95rem}
 .hold{position:relative;overflow:hidden;border:0;border-radius:999px;padding:8px 18px;background:var(--card);color:var(--ink);font-weight:700;box-shadow:inset 0 0 0 2px var(--line);user-select:none;-webkit-user-select:none;touch-action:none}
 .hold::before{content:"";position:absolute;inset:0;background:var(--figural);transform:scaleX(0);transform-origin:right;transition:transform .15s}
@@ -72,7 +81,7 @@ button{font:inherit;color:inherit;cursor:pointer}
   </header>
   <section class="hero">
     <h1>מה <span>מתרגלים</span> היום?</h1>
-    <p>בוחרים תחום ועונים על 10 שאלות. אחרי כל תשובה רואים מיד אם היא נכונה, ויש רמז למי שצריך.</p>
+    <p>בוחרים נושא אחד, או פעילות עם שאלות מכל הנושאים. אחרי כל תשובה רואים מיד אם היא נכונה, ויש רמז למי שצריך.</p>
   </section>
   <section class="tiles" aria-label="בחירת תחום">
     <button type="button" class="tile" data-mode="verbal">
@@ -91,11 +100,14 @@ button{font:inherit;color:inherit;cursor:pointer}
       <div class="bar"><i></i></div><p class="cnt">עוד לא התחלנו</p>
     </button>
   </section>
-  <button type="button" class="mixed" data-mode="mixed">
+  <section class="act" aria-label="פעילות">
     <svg viewBox="0 0 74 30" aria-hidden="true"><circle cx="15" cy="15" r="12" fill="#ff6b4a"/><rect x="30" y="3" width="24" height="24" rx="2" fill="#2f6df6"/><path d="M61 3 73 27H49Z" fill="#ffc21a"/></svg>
-    <div><b>תרגול מעורב</b><span>10 שאלות מכל התחומים, כמו במבחן</span></div>
-    <span class="go" aria-hidden="true">&#8592;</span>
-  </button>
+    <div class="act-t"><b>פעילות</b><span>שאלות מכל הנושאים, בסדר הפרקים של המבחן. כמה שאלות?</span></div>
+    <div class="lens" role="group" aria-label="מספר השאלות בפעילות">
+      <button type="button" data-len="10">10</button><button type="button" data-len="30">30</button><button type="button" data-len="40">40</button><button type="button" data-len="50">50</button><button type="button" data-len="60">60</button>
+    </div>
+  </section>
+  <button type="button" class="resume" id="resume" hidden></button>
   <footer class="foot">
     <button type="button" class="hold" id="parent-gate"><span>אזור הורים</span></button>
     <span>להורים: לחיצה ארוכה על הכפתור פותחת את הדוח.</span>
@@ -112,9 +124,18 @@ button{font:inherit;color:inherit;cursor:pointer}
 .dots i.ok{background:var(--good);box-shadow:none}
 .dots i.half{background:var(--figural);box-shadow:none}
 .dots i.no{background:var(--bad);box-shadow:none}
+.dots.long{align-items:center;gap:10px}
+.dots.long .bar{display:block;overflow:hidden}
+.dots.long .bar b{display:block;height:100%;background:var(--good);border-radius:99px;transition:width .3s}
+.dots.long span{flex:0 0 auto;font-weight:800;font-variant-numeric:tabular-nums}
+.qsub{padding:2px 10px;border-radius:99px;background:var(--bg);white-space:nowrap}
+.timer{margin-inline-start:auto;padding:2px 12px;border-radius:99px;background:var(--bg);color:var(--ink);font-weight:800;font-variant-numeric:tabular-nums}
+.timer.late{background:#fff1c2;color:#7a5600}
+.figwide{margin-left:auto}
+.figwide .fig{width:100%;height:auto}
 .qcard{background:var(--card);border-radius:26px;padding:22px 22px 20px;display:flex;flex-direction:column;gap:14px;border-top:10px solid var(--tone,var(--ink))}
-.qmeta{display:flex;align-items:center;gap:10px;color:var(--muted);font-weight:700;font-size:.95rem}
-.qmeta b{font:700 1.7rem/1 var(--display);color:var(--ink)}
+.qmeta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;color:var(--muted);font-weight:700;font-size:.95rem}
+.qmeta b{font:700 1.7rem/1 var(--display);color:var(--ink);white-space:nowrap}.qmeta span{white-space:nowrap}
 .stem{font-size:1.28rem;font-weight:600;max-width:60ch;line-height:1.45}
 .sentence{font-size:1.4rem;font-weight:700;line-height:1.7;max-width:56ch}
 .series{font-size:1.9rem;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:.04em;text-align:right}
@@ -222,7 +243,7 @@ td.n{font-variant-numeric:tabular-nums}
 .list{background:var(--card);border-radius:18px;padding:14px 18px;margin:0;list-style:none;display:flex;flex-direction:column;gap:8px}
 .list li{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline}
 .list small{color:var(--muted);font-weight:600}
-.mini{--cell:44px;flex-basis:100%}.mini .figrow,.mini .matrix{margin-left:0;margin-right:0}
+.mini{--cell:44px;flex-basis:100%}.mini .figwide{width:min(100%,230px)!important;margin-left:0;margin-right:0}.mini .figrow,.mini .matrix{margin-left:0;margin-right:0}
 .empty{background:var(--card);border-radius:18px;padding:22px;color:var(--muted)}
 .cfg{display:grid;grid-template-columns:minmax(0,1fr);gap:6px;background:var(--card);border-radius:18px;padding:16px 18px;max-width:640px}
 .cfg label{font-weight:700;font-size:.95rem;margin-top:6px}
@@ -294,10 +315,10 @@ function derive(){                       // rebuild per-question history and pra
   LOG.slice().sort(function(a,b){return a.ts-b.ts;}).forEach(function(r){
     if((r.child||"")!==me || r.qid==="__reset__" || r.ts<=resetAt) return;
     var p=prog[r.qid]||(prog[r.qid]={n:0,first:0,hist:[]}); p.n++; if(r.ok) p.first++; p.hist.push(r); if(p.hist.length>10) p.hist.shift();
-    var s=ses[r.s]||(ses[r.s]={ts:r.ts,end:r.ts,mode:r.mode,n:0,ok:0,stars:0}); s.n++; if(r.ok){ s.ok++; s.stars+=2; } else if(r.solved) s.stars+=1;
+    var s=ses[r.s]||(ses[r.s]={ts:r.ts,end:r.ts,mode:r.mode,n:0,ok:0,stars:0,dur:0}); s.n++; s.dur += s.n===1 ? Math.min(r.ms||0,300000) : Math.min(Math.max(0,r.ts-s.end),300000); if(r.ok){ s.ok++; s.stars+=2; } else if(r.solved) s.stars+=1;
     if(r.ts>s.end) s.end=r.ts;
   });
-  Object.keys(ses).forEach(function(k){ ses[k].ms=ses[k].end-ses[k].ts; });
+  Object.keys(ses).forEach(function(k){ ses[k].ms=ses[k].dur; });
   S.prog=prog; S.sessions=ses;
 }
 function validUrl(u){ return /^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec$/.test(u) || /^http:\/\/localhost(:\d+)?\//.test(u); }
@@ -345,6 +366,8 @@ function initStore(){ loadLocal(); readConnectLink(); derive(); pull(); }
 function totalStars(){ var t=0; Object.keys(S.sessions).forEach(function(k){ t += S.sessions[k].stars||0; }); return t; }
 function renderHome(){
   $("star-total").textContent = totalStars();
+  var sv=savedRun(), rb=$("resume");
+  if(sv){ var dn=sv.res.filter(Boolean).length; rb.textContent=(sv.kind==="activity" ? "להמשיך את הפעילות שהתחלנו" : "להמשיך את התרגול שהתחלנו ("+modeName(sv.mode)+")")+": שאלה "+(dn+1)+" מתוך "+sv.ids.length; rb.hidden=false; } else rb.hidden=true;
   ["verbal","quant","figural"].forEach(function(d){
     var qs = Q.filter(function(q){return q.domain===d;}), okc=0, seen=0;
     qs.forEach(function(q){ var l=lastOf(q.id); if(l){ seen++; if(l.ok) okc++; } });
@@ -355,22 +378,60 @@ function renderHome(){
 }
 
 /* ---------- choosing questions ---------- */
-function pick(mode){
-  var pool = Q.filter(function(q){ return mode==="mixed" || q.domain===mode; });
-  var rank = function(q){ var l=lastOf(q.id); return !l ? 1 : (l.ok ? 2 : 0); };   // missed last time, then new, then known
-  var sorted = shuffle(pool).sort(function(a,b){ return rank(a)-rank(b); });
-  var chosen;
-  if(mode==="mixed"){                                  // take turns between the three domains
-    var by={verbal:[],quant:[],figural:[]}; sorted.forEach(function(q){ by[q.domain].push(q); });
-    chosen=[]; var keys=shuffle(Object.keys(by));
-    while(chosen.length<SESSION_LEN && keys.some(function(k){return by[k].length;})){
-      keys.forEach(function(k){ if(chosen.length<SESSION_LEN && by[k].length) chosen.push(by[k].shift()); });
-    }
-  } else chosen = sorted.slice(0,SESSION_LEN);
-  return chosen.sort(function(a,b){ return a.difficulty-b.difficulty; }).map(function(q){return q.id;});
+var ORDER = ["אנלוגיה מילולית","השלמת משפטים","יוצא דופן","אוצר מילים","בעיה מילולית","מספר חסר בצורה","סדרת מספרים","סדרה צורנית","מטריצה","השלמת שטיח","אנלוגיה צורנית"];
+var RUN_KEY = "gifted-practice.run", tick = null;
+function subOrder(q){ var i=ORDER.indexOf(q.subtype); return i<0 ? 99 : i; }
+function modeName(m){ m=String(m||""); if(DOM[m]) return DOM[m].name; if(m.indexOf("activity")===0){ var n=m.split("-")[1]; return "פעילות" + (n ? " ("+n+")" : ""); } return m; }
+function target(list){                    // by the question type; a type that is still new borrows the level of its whole topic
+  var lv=level(stats(list));
+  if(lv===null && list.length){ var d=list[0].domain; lv=level(stats(Q.filter(function(q){ return q.domain===d; }))); return lv===null ? 3 : Math.min(4, Math.max(2, lv)); }   // a new type starts gently
+  return Math.min(5, Math.max(2, lv+1));
+}   // one step above what the child already handles
+function choose(pool, n){                 // new questions first, then missed ones, near the target difficulty
+  if(n<=0) return [];
+  var t=target(pool);
+  var far=function(d){ var x=d-t; return x===0 ? 0 : x===-1 ? 0.5 : x===1 ? 0.8 : Math.abs(x)*0.9; };   // mostly the target level, with easier and harder ones mixed in
+  return pool.map(function(q){ var l=lastOf(q.id); return {q:q, s:(!l ? 0 : (l.ok ? 6 : 1.5)) + far(q.difficulty) + Math.random()*2.2}; })
+    .sort(function(a,b){ return a.s-b.s; }).slice(0,n).map(function(x){ return x.q; });
 }
-function start(mode){
-  run = {id:"s"+Date.now().toString(36), mode:mode, ids:pick(mode), i:0, res:[], stars:0, t0:Date.now()};
+function share(groups, n){                // how many questions each group gives, in proportion to its size
+  var total=groups.reduce(function(a,g){ return a+g.length; },0); n=Math.min(n,total);
+  var c=groups.map(function(g){ return Math.min(g.length, Math.max(g.length?1:0, Math.round(n*g.length/total))); });
+  var sum=function(){ return c.reduce(function(a,b){ return a+b; },0); }, guard=0;
+  while(sum()>n && guard++<500){ var i=c.indexOf(Math.max.apply(null,c)); c[i]--; }
+  while(sum()<n && guard++<500){ var best=-1, room=0; groups.forEach(function(g,k){ if(g.length-c[k]>room){ room=g.length-c[k]; best=k; } }); if(best<0) break; c[best]++; }
+  return c;
+}
+function bySubtype(list){ var m={}; list.forEach(function(q){ (m[q.subtype]=m[q.subtype]||[]).push(q); }); return Object.keys(m).map(function(k){ return m[k]; }); }
+function fromDomain(d, n){ var g=bySubtype(Q.filter(function(q){ return q.domain===d; })), c=share(g,n), out=[]; g.forEach(function(x,k){ out=out.concat(choose(x,c[k])); }); return out; }
+function pick(kind, n){
+  var chosen;
+  if(kind==="activity"){                  // a bit of every topic; a topic that is still short gives what it has
+    var doms=["verbal","quant","figural"].map(function(d){ return Q.filter(function(q){ return q.domain===d; }); });
+    var quota=doms.map(function(g){ return Math.min(g.length, Math.floor(n/3)); }), left=Math.min(n, Q.length)-quota.reduce(function(a,b){return a+b;},0), guard=0;
+    while(left>0 && guard++<500){ var k=-1, room=0; doms.forEach(function(g,i){ if(g.length-quota[i]>room){ room=g.length-quota[i]; k=i; } }); if(k<0) break; quota[k]++; left--; }
+    chosen=[]; ["verbal","quant","figural"].forEach(function(d,i){ chosen=chosen.concat(fromDomain(d, quota[i])); });
+    chosen.sort(function(a,b){ return subOrder(a)-subOrder(b) || a.difficulty-b.difficulty; });
+  } else {
+    chosen=fromDomain(kind, n).sort(function(a,b){ return a.difficulty-b.difficulty; });
+  }
+  return chosen.map(function(q){ return q.id; });
+}
+function saveRun(){ try{ if(run) localStorage.setItem(RUN_KEY, JSON.stringify({id:run.id,mode:run.mode,kind:run.kind,n:run.n,ids:run.ids,i:run.i,res:run.res,stars:run.stars,t0:run.t0})); }catch(e){} }
+function clearRun(){ try{ localStorage.removeItem(RUN_KEY); }catch(e){} }
+function savedRun(){
+  try{ var r=JSON.parse(localStorage.getItem(RUN_KEY)||"null"); if(!r || !r.ids || !r.ids.every(function(id){ return byId[id]; })) return null;
+    var done=(r.res||[]).filter(Boolean).length; return done>0 && done<r.ids.length ? r : null; }catch(e){ return null; }
+}
+function start(kind, n){
+  n = n || SESSION_LEN;
+  run = {id:"s"+Date.now().toString(36), kind:kind, n:n, mode: kind==="activity" ? "activity-"+n : kind, ids:pick(kind,n), i:0, res:[], stars:0, t0:Date.now()};
+  if(!run.ids.length){ run=null; return; }
+  saveRun(); show("v-quiz"); renderQuestion();
+}
+function resumeRun(){
+  var r=savedRun(); if(!r) return;
+  run=r; run.res=run.res||[]; run.i=0; while(run.res[run.i]) run.i++;
   show("v-quiz"); renderQuestion();
 }
 
@@ -382,19 +443,26 @@ function figure(q){
   if(f.kind==="series") return '<div class="figrow" dir="ltr">'+c.map(box).join("")+ask+'</div>';
   if(f.kind==="analogy") return '<div class="figrow" dir="ltr"><div class="pairbox">'+box(c[0])+arrow+box(c[1])+'</div><div class="pairbox">'+box(c[2])+arrow+ask+'</div></div>';
   if(f.kind==="matrix") return '<div class="matrix" dir="ltr">'+c.map(box).join("")+ask+'</div>';
+  if(f.kind==="wide"){ var vb=/viewBox="0 0 (\d+) /.exec(c[0]); return '<div class="figwide" dir="ltr" style="width:min(100%,'+Math.round((vb ? +vb[1] : 340)*1.3)+'px)">'+c[0]+'</div>'; }
   if(f.kind==="numfig") return '<div class="figrow nums" dir="ltr">'+c.map(function(x){return '<div class="numbox">'+x+'</div>';}).join("")+'</div>';
   return "";
 }
 function renderDots(){
-  var h=""; for(var k=0;k<run.ids.length;k++){ var r=run.res[k]; h+='<i class="'+(r ? (r.ok?"ok":(r.solved?"half":"no")) : (k===run.i?"cur":""))+'"></i>'; }
-  $("dots").innerHTML=h; $("star-run").textContent=run.stars;
+  var n=run.ids.length, done=run.res.filter(Boolean).length, h="", box=$("dots");
+  if(n>12){ box.className="dots long"; h='<i class="bar"><b style="width:'+Math.round(100*done/n)+'%"></b></i><span>'+Math.min(run.i+1,n)+'/'+n+'</span>'; }
+  else { box.className="dots"; for(var k=0;k<n;k++){ var r=run.res[k]; h+='<i class="'+(r ? (r.ok?"ok":(r.solved?"half":"no")) : (k===run.i?"cur":""))+'"></i>'; } }
+  box.innerHTML=h; $("star-run").textContent=run.stars;
+}
+function clock(){
+  var c=run && run.cur; if(!c || c.done) return; var s=Math.floor((Date.now()-c.t)/1000), el=$("timer"); if(!el) return;
+  el.textContent=Math.floor(s/60)+":"+("0"+(s%60)).slice(-2); el.classList.toggle("late", s>=60);
 }
 function renderQuestion(){
   var q=byId[run.ids[run.i]]; if(!q){ finish(); return; }
-  run.cur={order:shuffle([0,1,2,3]), tries:0, hint:false, t:Date.now(), ms:0, wrong:{}, done:false};
+  run.cur={order:(q.fixed ? [0,1,2,3] : shuffle([0,1,2,3])), tries:0, hint:false, t:Date.now(), ms:0, wrong:{}, done:false};
   renderDots();
   var isFig = !!q.options[0].svg, h='';
-  h+='<div class="qmeta"><b>שאלה '+(run.i+1)+'</b><span>מתוך '+run.ids.length+'</span></div>';
+  h+='<div class="qmeta"><b>שאלה '+(run.i+1)+'</b><span>מתוך '+run.ids.length+'</span><span class="qsub">'+esc(q.subtype)+'</span><span class="timer" id="timer" aria-label="זמן לשאלה">0:00</span></div>';
   h+='<p class="stem">'+txt(q.stem)+'</p>';
   if(q.pair) h+='<div class="pairs">'+q.pair.map(function(p){return '<span>'+esc(p)+'</span>';}).join("")+'</div>';
   if(q.series) h+= q.domain==="quant" ? '<p class="series" dir="ltr">'+esc(q.series)+'</p>' : '<p class="sentence">'+esc(q.series)+'</p>';
@@ -406,6 +474,7 @@ function renderQuestion(){
   });
   h+='</div><div id="fb"></div><div class="qact"><button type="button" class="btn ghost" id="hint">רמז</button><button type="button" class="btn next" id="next" hidden>הלאה</button></div>';
   var card=$("qcard"); card.style.setProperty("--tone", DOM[q.domain].tone); card.innerHTML=h; card.dataset.qid=q.id;
+  clearInterval(tick); tick=setInterval(clock,1000);
 }
 function feedback(cls,title,body){ $("fb").innerHTML='<div class="fb '+cls+'"><h3>'+esc(title)+'</h3><p>'+body+'</p></div>'; }
 function answer(btn){
@@ -425,25 +494,28 @@ function answer(btn){
   }
 }
 function close(q, first, solved){
-  var c=run.cur; c.done=true;
+  var c=run.cur; c.done=true; clearInterval(tick);
   document.querySelectorAll("#opts .opt").forEach(function(b){ b.disabled=true; });
   $("hint").hidden=true; var nx=$("next"); nx.hidden=false; nx.textContent = (run.i===run.ids.length-1) ? "סיום" : "הלאה"; nx.focus();
   var now=Date.now();
   run.res[run.i]={id:q.id, ok:first, solved:solved};
   addRow({id:run.id+"-"+q.id+"-"+now.toString(36), ts:now, child:cfg.child||"", s:run.id, mode:run.mode, qid:q.id, domain:q.domain, subtype:q.subtype, d:q.difficulty, ok:first, solved:solved, tries:c.tries, hint:c.hint, ms:c.ms});
-  renderDots();
+  renderDots(); saveRun();
 }
 function finish(){
+  clearInterval(tick);
   if(!run) { show("v-home"); return; }
-  var n=run.res.filter(Boolean).length;
-  if(!n){ run=null; show("v-home"); renderHome(); return; }
+  var n=run.res.filter(Boolean).length, whole=n>=run.ids.length;
+  if(!n){ run=null; clearRun(); show("v-home"); renderHome(); return; }
+  if(whole) clearRun(); else saveRun();
   var okc=run.res.filter(function(r){return r&&r.ok;}).length;
-  $("done-title").textContent = n===0 ? "נתראה בפעם הבאה" : (okc>=n*0.8 ? "עבודה מצוינת!" : okc>=n*0.5 ? "יפה מאוד!" : "סיימנו, וממשיכים להתאמן");
-  $("done-score").innerHTML='<div><b>'+okc+'/'+n+'</b><span>נכון בניסיון ראשון</span></div><div><b>'+run.stars+'</b><span>כוכבים בתרגול הזה</span></div>';
+  $("done-title").textContent = !whole ? "עצרנו באמצע" : (okc>=n*0.8 ? "עבודה מצוינת!" : okc>=n*0.5 ? "יפה מאוד!" : "סיימנו, וממשיכים להתאמן");
+  $("done-score").innerHTML='<div><b>'+okc+'/'+n+'</b><span>נכון בניסיון ראשון</span></div><div><b>'+run.stars+'</b><span>כוכבים בתרגול הזה</span></div>'
+    + (whole ? '' : '<div><b>'+(run.ids.length-n)+'</b><span>שאלות נשארו. אפשר להמשיך מהמסך הראשי</span></div>');
   var miss=run.res.filter(function(r){return r&&!r.ok;});
   $("done-again").hidden=!miss.length;
   $("done-list").innerHTML=miss.map(function(r){ var q=byId[r.id]; return '<li>'+esc(q.subtype)+': '+esc(q.series||(q.pair?q.pair.join(" , "):q.stem))+'</li>'; }).join("");
-  $("done-more").textContent = run.mode==="mixed" ? "עוד תרגול מעורב" : "עוד תרגול באותו תחום";
+  $("done-more").textContent = run.kind==="activity" ? "פעילות חדשה באותו אורך" : "עוד תרגול באותו תחום";
   show("v-done"); renderHome();
 }
 
@@ -451,9 +523,9 @@ function finish(){
 function pct(a,b){ return b ? Math.round(100*a/b) : 0; }
 function secs(ms){ return ms ? Math.round(ms/1000)+" שנ׳" : "—"; }
 function stats(list){                       // list of questions; uses the latest answer to each
-  var o={total:list.length, seen:0, ok:0, hint:0, guess:0, ms:0, byD:{}};
+  var o={total:list.length, seen:0, ok:0, hint:0, guess:0, slow:0, ms:0, byD:{}};
   list.forEach(function(q){ var l=lastOf(q.id); if(!l) return;
-    o.seen++; if(l.ok) o.ok++; if(l.hint&&l.solved&&!l.ok) o.hint++; if(!l.ok && l.ms && l.ms<4000) o.guess++; o.ms+=l.ms||0;
+    o.seen++; if(l.ok) o.ok++; if(l.hint&&l.solved&&!l.ok) o.hint++; if(!l.ok && l.ms && l.ms<4000) o.guess++; if(l.ms>60000) o.slow++; o.ms+=l.ms||0;
     var b=o.byD[q.difficulty]||(o.byD[q.difficulty]={n:0,ok:0}); b.n++; if(l.ok) b.ok++; });
   return o;
 }
@@ -481,15 +553,16 @@ function renderReport(){
       +'<dt>שאלות שנענו</dt><dd>'+st.seen+' מתוך '+st.total+'</dd>'
       +'<dt>דרגת קושי שבשליטה</dt><dd>'+(lv===null?'אין מספיק נתונים':lv===0?'עדיין לא':lv+' מתוך 5')+'</dd>'
       +'<dt>זמן ממוצע לשאלה</dt><dd>'+(st.seen?secs(st.ms/st.seen):'—')+'</dd>'
+      +'<dt>שאלות שלקחו יותר מדקה</dt><dd>'+st.slow+'</dd>'
       +'<dt>תשובות מהירות ושגויות</dt><dd>'+st.guess+'</dd></dl></div>';
   });
   h+='</div></section>';
   var subs={}; Q.forEach(function(q){ (subs[q.domain+"|"+q.subtype]=subs[q.domain+"|"+q.subtype]||[]).push(q); });
   var weak=[], rows="";
-  Object.keys(subs).forEach(function(k){ var d=k.split("|")[0], name=k.split("|")[1], st=stats(subs[k]), g=grade(st);
+  Object.keys(subs).sort(function(a,b){ return subOrder(subs[a][0])-subOrder(subs[b][0]); }).forEach(function(k){ var d=k.split("|")[0], name=k.split("|")[1], st=stats(subs[k]), g=grade(st);
     if(g[0]==="weak") weak.push(name);
-    rows+='<tr><td>'+DOM[d].name+'</td><th scope="row">'+esc(name)+'</th><td class="n">'+st.seen+'/'+st.total+'</td><td class="n">'+(st.seen?pct(st.ok,st.seen)+'%':'—')+'</td><td class="n">'+st.hint+'</td><td><span class="pill '+g[0]+'">'+g[1]+'</span></td></tr>'; });
-  h+='<section class="rsec" style="margin-top:22px"><h2>לפי סוג שאלה</h2><div class="tw"><table><thead><tr><th>תחום</th><th>סוג שאלה</th><th>נענו</th><th>נכון בניסיון ראשון</th><th>נפתרו רק עם רמז</th><th>מצב</th></tr></thead><tbody>'+rows+'</tbody></table></div></section>';
+    rows+='<tr><td>'+DOM[d].name+'</td><th scope="row">'+esc(name)+'</th><td class="n">'+st.seen+'/'+st.total+'</td><td class="n">'+(st.seen?pct(st.ok,st.seen)+'%':'—')+'</td><td class="n">'+st.hint+'</td><td class="n">'+st.slow+'</td><td><span class="pill '+g[0]+'">'+g[1]+'</span></td></tr>'; });
+  h+='<section class="rsec" style="margin-top:22px"><h2>לפי סוג שאלה</h2><div class="tw"><table><thead><tr><th>תחום</th><th>סוג שאלה</th><th>נענו</th><th>נכון בניסיון ראשון</th><th>נפתרו רק עם רמז</th><th>יותר מדקה</th><th>מצב</th></tr></thead><tbody>'+rows+'</tbody></table></div></section>';
   h+='<section class="rsec" style="margin-top:22px"><h2>מה כדאי לחזק</h2><ul class="list">';
   if(weak.length) weak.forEach(function(w){ h+='<li><b>'+esc(w)+'</b><small>פחות מ-60% הצלחה בניסיון ראשון</small></li>'; });
   else h+='<li>'+(all.seen<10 ? 'עדיין מוקדם לקבוע. כדאי להשלים לפחות תרגול אחד בכל תחום.' : 'אין כרגע סוג שאלה שדורש חיזוק מיוחד.')+'</li>';
@@ -505,7 +578,7 @@ function renderReport(){
   if(sess.length){
     h+='<section class="rsec" style="margin-top:22px"><h2>תרגולים אחרונים</h2><div class="tw"><table><thead><tr><th>תאריך</th><th>תחום</th><th>נכון בניסיון ראשון</th><th>משך</th></tr></thead><tbody>';
     sess.slice(0,8).forEach(function(s){ var dt=new Date(s.ts);
-      h+='<tr><td class="n">'+dt.toLocaleDateString("he-IL")+' '+dt.toLocaleTimeString("he-IL",{hour:"2-digit",minute:"2-digit"})+'</td><td>'+DOM[s.mode].name+'</td><td class="n">'+s.ok+'/'+s.n+'</td><td class="n">'+Math.max(1,Math.round((s.ms||0)/60000))+' דק׳</td></tr>'; });
+      h+='<tr><td class="n">'+dt.toLocaleDateString("he-IL")+' '+dt.toLocaleTimeString("he-IL",{hour:"2-digit",minute:"2-digit"})+'</td><td>'+esc(modeName(s.mode))+'</td><td class="n">'+s.ok+'/'+s.n+'</td><td class="n">'+Math.max(1,Math.round((s.ms||0)/60000))+' דק׳</td></tr>'; });
     h+='</tbody></table></div></section>';
   }
   $("r-body").innerHTML=h;
@@ -558,14 +631,16 @@ function resetAll(){
 
 /* ---------- wiring ---------- */
 document.addEventListener("click",function(ev){
-  var t=ev.target.closest("[data-mode]"); if(t && !$("v-home").hidden && Q.length){ start(t.dataset.mode); return; }
+  var t=ev.target.closest("[data-mode]"); if(t && !$("v-home").hidden && Q.length){ start(t.dataset.mode, SESSION_LEN); return; }
+  var ln=ev.target.closest("[data-len]"); if(ln && !$("v-home").hidden && Q.length){ start("activity", +ln.dataset.len); return; }
   var o=ev.target.closest("#opts .opt"); if(o){ answer(o); return; }
   var b=ev.target.closest("button"); if(!b) return;
   if(b.id==="hint"){ var q=byId[run.ids[run.i]]; run.cur.hint=true; feedback("hint","רמז", txt(q.hint)); b.hidden=true; }
   else if(b.id==="next"){ run.i++; if(run.i>=run.ids.length) finish(); else renderQuestion(); }
   else if(b.id==="quit"){ finish(); }
   else if(b.id==="done-home"){ run=null; show("v-home"); renderHome(); }
-  else if(b.id==="done-more"){ start(run ? run.mode : "mixed"); }
+  else if(b.id==="done-more"){ if(run) start(run.kind, run.n); else show("v-home"); }
+  else if(b.id==="resume"){ resumeRun(); }
   else if(b.id==="parent-back"){ show("v-home"); renderHome(); }
   else if(b.id==="reset"){ resetAll(); }
   else if(b.id==="copy-link"){
@@ -589,7 +664,7 @@ window.addEventListener("online", function(){ if(cfg.url) pull(); });
 
 function boot(){
   initStore(); renderHome();
-  fetch("questions.json").then(function(r){ return r.json(); }).then(function(list){
+  fetch("questions.json?v=2").then(function(r){ return r.json(); }).then(function(list){
     Q=list; list.forEach(function(q){ byId[q.id]=q; }); renderHome();
   }).catch(function(){ $("sync-note").textContent="לא הצלחנו לטעון את השאלות. רעננו את הדף."; });
 }
