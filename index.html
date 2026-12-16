@@ -664,7 +664,7 @@ window.addEventListener("online", function(){ if(cfg.url) pull(); });
 
 function boot(){
   initStore(); renderHome();
-  fetch("questions.json?v=2").then(function(r){ return r.json(); }).then(function(list){
+  fetch("questions.json?v=3").then(function(r){ return r.json(); }).then(function(list){
     Q=list; list.forEach(function(q){ byId[q.id]=q; }); renderHome();
   }).catch(function(){ $("sync-note").textContent="לא הצלחנו לטעון את השאלות. רעננו את הדף."; });
 }
