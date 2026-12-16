@@ -228,6 +228,9 @@ td.n{font-variant-numeric:tabular-nums}
 .cfg label{font-weight:700;font-size:.95rem;margin-top:6px}
 .cfg input{font:inherit;padding:10px 12px;border:2px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);min-width:0}
 .cfg .btn{justify-self:start;margin-top:10px}
+.rnote.warn{background:#fff1c2;color:#5c4100;border-radius:14px;padding:10px 14px;font-weight:600}
+.linkrow{display:flex;flex-direction:column;align-items:flex-start;gap:8px;max-width:640px}
+.linkrow input{font:inherit;width:100%;padding:8px 10px;border:2px solid var(--line);border-radius:12px;background:#fff;color:var(--ink)}
 .danger{display:flex;flex-wrap:wrap;gap:10px;align-items:center;color:var(--muted);font-size:.95rem}
 </style>
 <main class="view" id="v-parent" hidden>
@@ -240,11 +243,18 @@ td.n{font-variant-numeric:tabular-nums}
     <form id="cfg-form" class="cfg">
       <label for="cfg-url">כתובת הסקריפט</label>
       <input id="cfg-url" type="url" dir="ltr" inputmode="url" autocomplete="off" placeholder="https://script.google.com/macros/s/.../exec">
-      <label for="cfg-child">שם הילד, אם כמה ילדים מתרגלים</label>
-      <input id="cfg-child" type="text" maxlength="30" autocomplete="off">
+      <label for="cfg-child">שם הילד. חייב להיות זהה בכל המכשירים</label>
+      <input id="cfg-child" type="text" maxlength="30" autocomplete="off" list="cfg-child-list">
+      <datalist id="cfg-child-list"></datalist>
       <button type="submit" class="btn">שמירה ובדיקת חיבור</button>
     </form>
     <p class="rnote" id="cfg-status" role="status"></p>
+    <p class="rnote warn" id="cfg-names" hidden></p>
+    <div class="linkrow" id="cfg-link" hidden>
+      <button type="button" class="btn ghost" id="copy-link">העתקת קישור חיבור למכשיר נוסף</button>
+      <input id="link-out" type="text" dir="ltr" readonly hidden aria-label="קישור חיבור">
+      <p class="rnote" id="link-note">פותחים את הקישור במכשיר השני, והוא מתחבר לגיליון עם אותו שם ילד. מי שמחזיק בקישור יכול לגשת לגיליון, ולכן שולחים אותו רק לעצמכם.</p>
+    </div>
   </section>
   <div class="danger"><button type="button" class="btn ghost" id="reset" style="font-size:.95rem;padding:8px 16px">איפוס הדוח</button><span id="reset-note">מתחיל את הדוח מחדש. התשובות הישנות נשארות שמורות בגיליון.</span></div>
 </main>
@@ -295,6 +305,7 @@ function setNet(state){
   net.state=state;
   var t = !cfg.url ? "ההתקדמות נשמרת במכשיר הזה בלבד." : state==="ok" ? (OUTBOX.length ? "שולח תשובות לגיליון התוצאות..." : "ההתקדמות נשמרת בגיליון התוצאות.")
         : state==="wait" ? "מתחבר לגיליון התוצאות..." : "אין כרגע חיבור לגיליון. התשובות נשמרות במכשיר ויישלחו בהמשך.";
+  if(cfg.url && state==="ok" && !Object.keys(S.prog).length && otherNames().length) t="בגיליון יש תשובות תחת שם ילד אחר. בדקו את שם הילד באזור ההורים.";
   $("sync-note").textContent=t;
   var c=$("cfg-status"); if(c && !$("v-parent").hidden) connStatus();
 }
@@ -308,7 +319,8 @@ function pull(){                         // read every row from the sheet and ad
     var have={}; LOG.forEach(function(r){ have[r.id]=1; });
     var remote={}; j.rows.forEach(function(a){ if(!a || !a[0]) return; remote[a[0]]=1; if(!have[a[0]]){ LOG.push(fromSheet(a)); have[a[0]]=1; } });
     LOG.forEach(function(r){ if(!remote[r.id] && OUTBOX.indexOf(r.id)<0) OUTBOX.push(r.id); });   // rows the sheet is missing
-    net.count=j.rows.length; saveLocal(); derive(); setNet("ok"); renderHome(); if(!$("v-parent").hidden) renderReport();
+    var names={}; j.rows.forEach(function(a){ if(a && a[0] && a[6]!=="__reset__") names[String(a[3]||"")]=1; });
+    net.names=Object.keys(names); net.count=j.rows.length; lastPull=Date.now(); saveLocal(); derive(); setNet("ok"); renderHome(); if(!$("v-parent").hidden) renderReport();
     return flush().then(function(){ return true; });
   }).catch(function(){ setNet("down"); return false; });
 }
@@ -323,8 +335,11 @@ function flush(){                        // send the rows that are still waiting
       if(OUTBOX.length) return flush();
     }).catch(function(){ net.busy=false; setNet("down"); });
 }
+var lastPull=0;
+function refresh(){ if(cfg.url && !net.busy && Date.now()-lastPull>15000){ lastPull=Date.now(); pull(); } }   // pick up answers given on other devices
+function otherNames(){ var me=cfg.child||""; return (net.names||[]).filter(function(n){ return n!==me; }); }
 function addRow(r){ LOG.push(r); OUTBOX.push(r.id); saveLocal(); derive(); flush(); }
-function initStore(){ loadLocal(); derive(); pull(); }
+function initStore(){ loadLocal(); readConnectLink(); derive(); pull(); }
 
 /* ---------- home ---------- */
 function totalStars(){ var t=0; Object.keys(S.sessions).forEach(function(k){ t += S.sessions[k].stars||0; }); return t; }
@@ -498,9 +513,33 @@ function renderReport(){
 function connStatus(){
   var el=$("cfg-status"); if(!el) return;
   if(document.activeElement!==$("cfg-url")) $("cfg-url").value=cfg.url; if(document.activeElement!==$("cfg-child")) $("cfg-child").value=cfg.child;
+  nameHint();
   el.textContent = !cfg.url ? "המכשיר לא מחובר לגיליון. התשובות נשמרות רק כאן."
     : net.state==="ok" ? "מחובר. בגיליון " + (net.count||0) + " שורות" + (OUTBOX.length ? ", ועוד " + OUTBOX.length + " תשובות ממתינות לשליחה." : ".")
     : net.state==="wait" ? "בודק את החיבור..." : "לא הצלחנו להגיע לגיליון. בדקו את הכתובת ואת החיבור לאינטרנט. " + OUTBOX.length + " תשובות ממתינות במכשיר.";
+}
+function nameHint(){                      // the child's name decides whose answers are shown; help the parent match it
+  var el=$("cfg-names"), list=$("cfg-child-list"), others=otherNames(); if(!el) return;
+  while(list.firstChild) list.removeChild(list.firstChild);
+  (net.names||[]).forEach(function(n){ if(n){ var o=document.createElement("option"); o.value=n; list.appendChild(o); } });
+  if(cfg.url && net.state==="ok" && others.length){
+    var shown=others.map(function(n){ return n ? '"'+n+'"' : "בלי שם"; }).join(", ");
+    el.textContent="בגיליון יש תשובות גם תחת: "+shown+". כל מכשיר מציג רק את התשובות של השם שכתוב בו, ולכן צריך לכתוב בדיוק את אותו שם בכל המכשירים.";
+    el.hidden=false;
+  } else el.hidden=true;
+  $("cfg-link").hidden=!cfg.url;
+}
+function connectLink(){
+  var payload=btoa(unescape(encodeURIComponent(JSON.stringify({u:cfg.url,c:cfg.child||""})))).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"");
+  return location.origin+location.pathname+"#connect="+payload;
+}
+function readConnectLink(){               // a link made on a connected device sets up this one
+  var m=/^#connect=([\w-]+)$/.exec(location.hash||""); if(!m) return;
+  try{
+    var j=JSON.parse(decodeURIComponent(escape(atob(m[1].replace(/-/g,"+").replace(/_/g,"/")))));
+    if(j && validUrl(String(j.u||""))){ cfg.url=String(j.u); cfg.child=String(j.c||"").slice(0,30); saveCfg(); }
+  }catch(e){}
+  try{ history.replaceState(null,"",location.pathname+location.search); }catch(e){ location.hash=""; }
 }
 function saveConn(ev){
   ev.preventDefault();
@@ -529,7 +568,14 @@ document.addEventListener("click",function(ev){
   else if(b.id==="done-more"){ start(run ? run.mode : "mixed"); }
   else if(b.id==="parent-back"){ show("v-home"); renderHome(); }
   else if(b.id==="reset"){ resetAll(); }
+  else if(b.id==="copy-link"){
+    var link=connectLink(), out=$("link-out"), note=$("link-note");
+    var fallback=function(){ out.hidden=false; out.value=link; out.focus(); out.select(); note.textContent="סמנו והעתיקו את הקישור, ופתחו אותו במכשיר השני. שלחו אותו רק לעצמכם."; };
+    try{ navigator.clipboard.writeText(link).then(function(){ note.textContent="הקישור הועתק. פתחו אותו במכשיר השני. שלחו אותו רק לעצמכם."; }, fallback); }catch(e){ fallback(); }
+  }
+  if(b.id==="done-home" || b.id==="parent-back") refresh();
 });
+document.addEventListener("visibilitychange", function(){ if(!document.hidden) refresh(); });
 $("cfg-form").addEventListener("submit", saveConn);
 window.addEventListener("online", function(){ if(cfg.url) pull(); });
 (function(){                                  // parents: press and hold to open the report
